@@ -13,7 +13,7 @@ composer install
 php artisan key:generate
 php artisan migrate --seed      # creates tables and imports the current website content
 php artisan storage:link        # serves uploaded images from /storage
-php artisan admin:create you@example.org --name="Your Name"   # first admin; prompts for a password (min. 12 characters). Add more under Admin users in the panel.
+php artisan admin:create you@example.org --name="Your Name"   # first admin; prompts for a password (min. 12 characters), or reads ADMIN_PASSWORD when set. Add more under Admin users in the panel.
 php artisan serve               # http://localhost:8000
 ```
 

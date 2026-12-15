@@ -10,7 +10,8 @@ Artisan::command('inspire', function () {
 })->purpose('Display an inspiring quote');
 
 Artisan::command('admin:create {email} {--name=PEN Admin}', function (string $email) {
-    $password = $this->secret('Password (min. 12 characters)');
+    // Without a terminal (for example a cPanel cron job) the password comes from ADMIN_PASSWORD.
+    $password = getenv('ADMIN_PASSWORD') ?: $this->secret('Password (min. 12 characters)');
 
     $validator = Validator::make(['email' => $email, 'password' => $password], [
         'email' => ['required', 'email', 'unique:users,email'],
