@@ -183,6 +183,64 @@
  ],
  "articles": [
   {
+   "slug": "annual-fundraising-2025-bridges-to-brilliance",
+   "title": "Annual Fundraising 2025: “Bridges to Brilliance”",
+   "category": "News",
+   "date_label": "2025",
+   "image": "/images/Banner-Final-2-scaled.jpg",
+   "summary": "PEN hosted its 2025 fundraising event, bringing together philanthropists, corporate leaders and education advocates.",
+   "body": [
+    "PEN hosted its 2025 fundraising event, bringing together philanthropists, corporate leaders and education advocates. Guests saw before-and-after visuals of infrastructure projects, and the singer Shafqat Amanat Ali Khan performed for the cause. Donors and corporate representatives were recognized on stage."
+   ],
+   "source": null,
+   "source_url": null,
+   "position": 1
+  },
+  {
+   "slug": "pef-inter-school-competitions-results",
+   "title": "PEF Inter-School Competitions: results",
+   "category": "News",
+   "date_label": "October–December 2025",
+   "image": "/images/Oct-Dec.jpg",
+   "summary": "PEN students won positions in speech, Naat, athletics and Quran recitation at the PEF inter-school competitions.",
+   "body": [
+    "PEN students took part in the Punjab Education Foundation (PEF) inter-school competitions. The results were:",
+    "<ul><li><b>Aleeza Sohail</b>, GPS Dhok Ladhial, Class 6: Speech (Urdu), 1st</li><li><b>Nitash Haider</b>, GPS Dhok Heral, Class 4: Naat, 1st</li><li><b>Umair Sadiq</b>, GGCMS Maira Khambali, Class 5: 100m race, 1st</li><li><b>Ajwa Babar</b>, GGCMS Maira Khambali, Class 5: Speech, 3rd</li><li><b>Ayeza Noor</b>, GGCMS Maira Khambali, Class 4: Speech, 4th</li><li><b>Atta Muhammad</b>, GGCMS Maira Khambali, Class 5: Quran recitation, 4th</li></ul>",
+    "Source: PEN Newsletter Q3 (Oct–Dec 2025)."
+   ],
+   "source": null,
+   "source_url": null,
+   "position": 2
+  },
+  {
+   "slug": "ipac-team-visit-to-sheikhupura-school",
+   "title": "IPAC team visit to Sheikhupura school",
+   "category": "News",
+   "date_label": "PEN news",
+   "image": "/images/IMG_5440.jpg",
+   "summary": "An IPAC delegation visited a PEN school in Sheikhupura to plan a roadmap towards a model school.",
+   "body": [
+    "An IPAC delegation visited a PEN school in Sheikhupura to assess facilities and create a roadmap towards a model school; feedback was positive."
+   ],
+   "source": null,
+   "source_url": null,
+   "position": 3
+  },
+  {
+   "slug": "sindh-cultural-day-and-sindh-balochistan-activities",
+   "title": "Sindh Cultural Day and Sindh & Balochistan activities",
+   "category": "News",
+   "date_label": "PEN news",
+   "image": "/images/IMG_5468.jpg",
+   "summary": "Inter-school competitions celebrating Sindhi culture, Teachers’ Day and Shah Abdul Latif Bhitai’s heritage.",
+   "body": [
+    "Inter-school competitions showcased Sindhi culture, with certificate awards, Teachers’ Day and a Shah Abdul Latif Bhitai heritage celebration."
+   ],
+   "source": null,
+   "source_url": null,
+   "position": 4
+  },
+  {
    "slug": "ali-garh-model-school-sports-gala-2025",
    "title": "A day of teamwork, talent and possibility",
    "category": "News",
@@ -194,7 +252,7 @@
    ],
    "source": "Ali Garh Model School Sports Gala 2025",
    "source_url": "https://pen.org.pk/ali-garh-model-school-sports-gala-2025/",
-   "position": 1
+   "position": 5
   },
   {
    "slug": "second-annual-health-screening-camp",
@@ -209,7 +267,7 @@
    ],
    "source": "Second Annual Health Screening Camp",
    "source_url": "https://pen.org.pk/second-annual-health-screening-camp/",
-   "position": 2
+   "position": 6
   },
   {
    "slug": "pakistan-maths-challenge-2024",
@@ -224,37 +282,100 @@
    ],
    "source": "Pakistan Maths Challenge 2024",
    "source_url": "https://pen.org.pk/pakistan-maths-challenge-2024/",
-   "position": 3
+   "position": 7
+  },
+  {
+   "slug": "pen-student-represents-pakistan-at-the-un",
+   "title": "PEN Student Represents Pakistan at the UN",
+   "category": "PEN heroes",
+   "date_label": "Student stories",
+   "image": "/images/IMG_5580.jpg",
+   "summary": "Darkhshan Jokhio of GGSS Ward No. 1, Thatta, represented girls from Pakistan at the United Nations General Assembly.",
+   "body": [
+    "<b>Student:</b> Ms. Darkhshan Jokhio<br><b>School:</b> Government Girls Secondary School, Ward No. 1, District Thatta",
+    "According to a PEN presentation, Ms. Darkhshan Jokhio represented Pakistan at the United Nations General Assembly in New York. She was elected as a member of the Students’ Representative Council to represent girls from Pakistan at the UN.",
+    "Her father, a postman, relocated his family to Thatta so that his daughter could attend a PEN school. During her international visit, she met former US President Barack Obama and delivered a speech on girls’ education and the practice of early child marriage in Pakistan.",
+    "Darkhshan was studying at Degree College, Thatta at the time the presentation was prepared. Her ambition was to become a Navy officer."
+   ],
+   "source": null,
+   "source_url": null,
+   "position": 8
   },
   {
    "slug": "the-next-bapsi-sidhwa",
-   "title": "A young writer finds her voice",
+   "title": "The Next Bapsi Sidhwa",
    "category": "PEN heroes",
    "date_label": "Student stories",
    "image": "/images/kk3-1.jpg",
-   "summary": "Komal Latif’s prize-winning essay shows what opportunity can unlock.",
+   "summary": "Komal Latif’s prize-winning essay, among more than 2,000 participants, shows what opportunity can unlock.",
    "body": [
-    "Komal Latif, a Class VIII student at Government Girls Middle School, Kot Lakhpat, won first prize in an English creative-writing competition with more than 2,000 participants.",
-    "Her essay celebrated a hardworking farmer in her neighbourhood. PEN’s academic team helped her return to school after financial pressures interrupted her education. She continued studying while supporting her family, with the ambition of becoming a teacher."
+    "<b>Student:</b> Ms. Komal Latif<br><b>School:</b> Government Girls High School, Kot Lakhpat, Lahore",
+    "Every year, Little Art organizes an English-language creative writing competition among private-school students in Lahore. In 2014, PEN partnered with Little Art to include public-school students in the annual competition.",
+    "More than 2,000 students from public and private schools participated, writing essays on the topic “My Ideal Personality.”",
+    "Ms. Komal Latif, a Class VIII student at Government Girls High School, Kot Lakhpat, chose a farmer from her neighborhood as her ideal personality. She admired his hard work, honesty and positive attitude despite the challenges he faced, including high land-leasing costs, climate change, droughts and unseasonable rainfall.",
+    "Her essay won first prize among more than 2,000 participants. What made her achievement particularly inspiring was that she had only started learning English a few years earlier, while many competing students had studied English since kindergarten.",
+    "Komal was an enthusiastic reader who regularly asked her English teacher, Ms. Riffat, to bring her English-language books.",
+    "Her journey was not easy. After her father passed away in 2009, Komal had to leave school and work in people’s homes to support her family. Her mother worked as a housemaid, while Komal helped support her three siblings by doing laundry work after school.",
+    "When PEN’s academic team learned about her circumstances, they visited her home and encouraged her mother to allow Komal to continue her education. After several visits, her mother agreed on the condition that Komal would continue working in the evenings.",
+    "Despite these difficulties, Komal remained determined to complete her education and pursue her dream of enrolling at the University of Education, Lahore, to become a teacher."
    ],
    "source": "The next Bapsi Sidhwa",
    "source_url": "https://pen.org.pk/the-next-bapsi-sidhwa/",
-   "position": 4
+   "position": 9
   },
   {
    "slug": "against-all-odds",
-   "title": "An education that changed Sajid’s path",
+   "title": "Against All Odds",
    "category": "PEN heroes",
    "date_label": "Student stories",
    "image": "/images/Sajid-Ali-2.png",
-   "summary": "From leaving school to returning with determination and support.",
+   "summary": "Sajid Ali left school to support his family. With PEN’s help he returned, topped Urdu across District Lahore and now serves in the Punjab Police.",
    "body": [
-    "When financial hardship interrupted Sajid Ali’s education, PEN’s academic team worked with his family to bring him back to Government Boys Middle School, Sadhoki.",
-    "With sponsorship and encouragement, Sajid returned to the classroom. He won a PEN Urdu essay competition and achieved 91% in his Class VIII exams. PEN’s account records that he later joined Punjab Police as a constable."
+    "<b>Student:</b> Mr. Sajid Ali<br><b>School:</b> Government Boys High School, Sadhoki, Lahore",
+    "Mr. Sajid Ali is an inspiring example of perseverance and determination.",
+    "The youngest of seven brothers, Sajid was the only one among them to complete primary education. His family faced extreme poverty. His father earned a living by herding goats for other villagers, while his mother was a housewife with a visual impairment.",
+    "Sajid’s brothers had left the family, and two of them were reportedly imprisoned on drug-related charges.",
+    "His school head teacher, Mr. Shehzad, recalled that Sajid often came to school without shoes, and teachers would contribute money to buy him a pair. Despite his difficult circumstances, Sajid was a bright student who frequently secured top positions in his class.",
+    "At times, he even fainted during morning assembly because he had not eaten for days.",
+    "When Sajid reached Class VI, his attendance became irregular, and eventually he stopped attending school altogether. His father wanted him to work and contribute to the family’s income rather than continue his education.",
+    "After PEN adopted Government Boys High School, Sadhoki, the head teacher brought Sajid’s situation to the attention of PEN’s academic team.",
+    "PEN’s team visited his family several times and worked to convince his parents to let him return to school. To remove the financial burden, PEN offered to sponsor his education, including his college studies.",
+    "Eventually, Sajid returned to school and became a regular student.",
+    "He went on to win first prize in PEN’s inter-school Urdu essay-writing competition. He also achieved 91% marks in his Class VIII examinations and secured the highest marks in Urdu across District Lahore in the PEC examinations.",
+    "Today, according to the story published by PEN, Sajid Ali is serving in the Punjab Police as a constable."
    ],
    "source": "Against all odds",
    "source_url": "https://pen.org.pk/against-all-odds/",
-   "position": 5
+   "position": 10
+  },
+  {
+   "slug": "what-is-a-progressive-education-network",
+   "title": "The Progressive Education Network: Revolutionizing Public Education",
+   "category": "Blog",
+   "date_label": "PEN blog",
+   "image": "/images/IMG_4701-1-min-scaled.jpg",
+   "summary": "What is a progressive education network? How PEN is transforming public education in Pakistan.",
+   "body": [
+    "In a world where quality education is often a privilege rather than a right, the Progressive Education Network (PEN) emerges as a beacon of hope. Established in 2005, this non-profit organization is dedicated to transforming the public education system in Pakistan. By adopting struggling government schools and integrating digital interventions, PEN strives to provide free, high-quality education to students from underprivileged backgrounds. The organization’s mission is ambitious yet vital: to have more than one million children enrolled in PEN-adopted schools by 2025.",
+    "<b>The Genesis of PEN</b><br>The Progressive Education Network was founded on the principle that every child has the right to basic education, a right often unmet in the public sector. Recognizing the dire need for intervention, PEN stepped in to fill the gap. Through a series of community development projects, the organization focuses on the welfare and grooming of marginalized children. These initiatives are not merely about education but about creating a nurturing environment where students can thrive.",
+    "<b>PEN Academy: A Collective Impact Initiative</b><br>Launched in 2019, PEN Academy represents a significant leap forward in PEN’s efforts to enhance K-12 education. This initiative leverages Information and Communication Technologies (ICTs) to support student achievement from early childhood through to college. The use of ICTs in education is a game-changer, offering interactive learning experiences that traditional methods often lack. By integrating these technologies, PEN Academy aims to bridge the educational divide and provide students with the tools they need to succeed in a rapidly evolving digital world. This digital integration lays a solid foundation of education, ensuring that students are well equipped for future academic and professional challenges.",
+    "<b>Nationwide Adoption of Public Schools</b><br>A core strategy of PEN is the adoption and transformation of public schools across Pakistan. These schools, often plagued by inadequate infrastructure and resources, are turned into model institutions through PEN’s comprehensive approach. The transformation involves upgrading physical facilities, ensuring the availability of quality educational materials, and fostering an inclusive, supportive learning environment.",
+    "<b>Improving Infrastructure</b><br>One of the first steps in this transformation is improving the infrastructure of adopted schools. PEN ensures that schools have safe and conducive learning environments. This includes renovating buildings, providing necessary furniture, and ensuring that schools are equipped with basic amenities like clean water and proper sanitation facilities.",
+    "<b>Enhancing Educational Quality</b><br>PEN’s commitment to quality education is unwavering. The organization works tirelessly to provide access to quality educational resources and training for teachers. By focusing on what happens inside the classroom, PEN ensures that students receive a holistic education that goes beyond rote learning. This approach encourages critical thinking, creativity and a lifelong love for learning.",
+    "<b>Teacher Training and Development</b><br>Teachers are at the heart of PEN’s mission. The organization provides extensive training and professional development opportunities for teachers, equipping them with modern teaching methodologies and tools. This continuous professional development ensures that teachers are well prepared to handle diverse classrooms and can effectively use digital tools to enhance the learning experience.",
+    "<b>Core Values Driving PEN’s Success</b><br>The success of PEN’s initiatives is deeply rooted in its commitment to several core values: social responsibility, corporate governance, high impact and radical transparency.",
+    "<b>Social Responsibility</b><br>PEN operates on the belief that providing basic education is a social responsibility that transcends individual efforts. It acknowledges that while the public sector struggles to fulfil this duty, the private sector must step in to create a progressive and forward-looking nation. This collective approach ensures that education is seen not just as a governmental obligation but as a societal duty.",
+    "<b>Corporate Governance</b><br>Maintaining the highest standards of corporate governance is paramount to PEN. The organization’s operations are transparent, ethical and accountable, ensuring that all activities are conducted with integrity and professionalism. This strong governance framework builds trust among stakeholders and ensures the sustainability of PEN’s initiatives.",
+    "<b>High Impact</b><br>PEN’s interventions are designed to have a high impact and reach a large number of students through the public school system. The focus is not only on improving physical infrastructure but also on enhancing the overall educational experience. This dual approach ensures that while schools are physically upgraded, the quality of education remains the primary focus.",
+    "<b>The Impact of Progressive Learning</b><br>The progressive learning model adopted by PEN is designed to cater to the diverse needs of students, especially those from underprivileged backgrounds. This model emphasizes student-centred learning, where the focus is on developing critical thinking, problem-solving skills and creativity. Progressive learning moves away from traditional rote memorization, encouraging students to explore, inquire and understand concepts deeply.",
+    "<b>Addressing the Lack of Education</b><br>In many parts of Pakistan, access to quality education is severely limited. PEN addresses this lack by making education accessible and affordable for all, particularly for those in marginalized communities. By adopting public schools and transforming them into centers of excellence, PEN ensures that even the most disadvantaged children have the opportunity to receive a quality education.",
+    "<b>Modernizing the Education System</b><br>PEN’s efforts are not just about improving existing conditions but about modernizing the entire education system. By integrating digital tools and ICTs, PEN prepares students for the future. These modern interventions make learning more engaging and relevant, helping students develop skills that are essential in the 21st century.",
+    "<b>Future Aspirations</b><br>Looking ahead, PEN aims to expand its reach and impact. With the goal of having over one million children in PEN-adopted schools by 2025, the organization is focused on scaling its initiatives and ensuring that every child has access to quality education. This ambitious target reflects PEN’s dedication to creating lasting change in the education sector.",
+    "The Progressive Education Network is more than just an organization; it is a movement toward educational equity and excellence. By transforming public schools, leveraging digital interventions and committing to its core values, PEN is making a profound impact on the lives of thousands of children. As the organization continues to grow, its mission of providing free, quality education to underprivileged children brings hope and opportunities to the next generation. The work of PEN underscores the belief that with the right support and resources, every child can achieve their full potential and contribute to a progressive, forward-looking nation."
+   ],
+   "source": null,
+   "source_url": null,
+   "position": 11
   },
   {
    "slug": "the-use-of-social-media-as-a-learning-tool",
@@ -269,7 +390,7 @@
    ],
    "source": null,
    "source_url": "https://pen.org.pk/the-use-of-social-media-as-a-learning-tool/",
-   "position": 6
+   "position": 12
   },
   {
    "slug": "how-education-can-transform-lives-a-pathway-to-progress",
@@ -284,7 +405,7 @@
    ],
    "source": null,
    "source_url": "https://pen.org.pk/how-education-can-transform-lives-a-pathway-to-progress/",
-   "position": 7
+   "position": 13
   },
   {
    "slug": "how-education-breaks-the-cycle-of-poverty-insights-from-progressive-education-network-pen",
@@ -299,59 +420,134 @@
    ],
    "source": null,
    "source_url": "https://pen.org.pk/how-education-breaks-the-cycle-of-poverty-insights-from-progressive-education-network-pen/",
-   "position": 8
+   "position": 14
   },
   {
    "slug": "why-donate-to-progressive-education-network",
-   "title": "Why support Progressive Education Network?",
+   "title": "Why Donate to Progressive Education Network?",
    "category": "Blog",
    "date_label": "6 June 2024",
    "image": "/images/modelschoolpic1-ezgif.com-resize-1.jpg",
-   "summary": "How support for public schools can help more children learn.",
+   "summary": "Why your support for PEN helps more children in Pakistan receive a free, quality education.",
    "body": [
-    "PEN’s approach focuses on improving existing government schools through stronger teaching, school facilities and digital resources.",
-    "The article explains the need for community support in schools that face shortages of resources, helping children access free quality education."
+    "In a world where education is a fundamental right, millions of children in Pakistan still face barriers to accessing quality education. The Progressive Education Network (PEN) stands as a beacon of hope, striving to overcome these challenges by providing free education to underprivileged children. If you are considering ways to make a significant impact, donating to PEN is a powerful choice. This article explores the reasons why you should donate now to support this crucial cause, emphasizing the importance of addressing the lack of education in Pakistan’s public education system.",
+    "<b>The State of the Education System in Pakistan</b>",
+    "<i>A Grim Reality.</i> Pakistan’s education system faces numerous challenges, with millions of children out of school and many more receiving subpar education. The lack of education is particularly pronounced in rural areas and among marginalized communities. Public schools often suffer from inadequate infrastructure, insufficient teaching staff and outdated curricula, leaving students ill-prepared for the future.",
+    "<i>The Need for Intervention.</i> This dire situation calls for immediate intervention. The government alone cannot bridge the educational gap, necessitating the involvement of non-profit organizations like PEN. By donating to PEN, you contribute to a movement dedicated to transforming the education landscape in Pakistan.",
+    "<b>About Progressive Education Network (PEN)</b>",
+    "<i>Mission and Vision.</i> Established in 2005, PEN is a professionally managed, non-profit organization committed to providing free quality education to underprivileged children by adopting struggling government schools. PEN aims to modernize the public education system through digital interventions and community development projects, ensuring that every child has access to education.",
+    "<i>Achievements and Goals.</i> PEN has already made significant strides in its mission. With the goal of having more than one million children enrolled in PEN-adopted schools by 2025, the organization continues to expand its reach and impact. Through initiatives like PEN Academy, PEN is improving K-12 student achievement using Information and Communication Technologies (ICTs), providing a solid foundation of education from early childhood to college.",
+    "<b>Why Donate to PEN?</b>",
+    "<i>Transforming Lives Through Free Education.</i> One of the primary reasons to donate to PEN is its commitment to providing free education. Your donation directly contributes to eliminating the barriers that prevent underprivileged children from accessing education. By supporting PEN, you help create opportunities for children who would otherwise be left behind.",
+    "<i>Addressing the Lack of Education.</i> PEN’s work is crucial in addressing the widespread lack of education in Pakistan. By adopting public schools, PEN ensures that even the most marginalized children receive a quality education. Your donation helps PEN tackle the root causes of educational disparity, providing hope and opportunities to thousands of children.",
+    "<i>Modernizing the Education System.</i> PEN is at the forefront of modernizing Pakistan’s education system. By integrating digital tools and ICTs, PEN transforms traditional classrooms into dynamic learning environments. These technologies make learning more interactive and engaging, helping students develop critical thinking skills and prepare for the future. Donating to PEN supports these innovative approaches, ensuring that students receive a 21st-century education.",
+    "<i>Improving School Infrastructure.</i> A significant portion of PEN’s work involves improving the physical infrastructure of adopted schools. Many public schools in Pakistan lack basic amenities, such as clean water, proper sanitation and safe classrooms. PEN renovates these schools, creating a conducive learning environment where students can focus on their studies. Your donation helps PEN continue this vital work, providing students with the facilities they need to succeed.",
+    "<i>Enhancing Teacher Training.</i> Teachers are the backbone of any education system. PEN invests in extensive training and professional development for teachers, equipping them with modern teaching methodologies and tools. By donating to PEN, you support the continuous improvement of teaching quality, ensuring that students receive the best possible education.",
+    "<i>Promoting Social Responsibility.</i> Supporting PEN is an act of social responsibility. Education is a fundamental right, and by donating, you contribute to a cause that seeks to uplift the most vulnerable members of society. Your contribution helps build a more equitable and progressive nation, where every child has the chance to succeed.",
+    "<i>Ensuring High Impact and Transparency.</i> PEN is committed to high impact and transparency in all its initiatives. The organization ensures that your donation reaches those who need it most, making a tangible difference in the lives of thousands of children. PEN’s radical transparency means that all information about its projects and finances is available to stakeholders, fostering trust and accountability.",
+    "<b>The Impact of Your Donation</b>",
+    "<i>Changing Lives, One Child at a Time.</i> Your donation to PEN has a profound impact on individual lives. By providing free education, PEN helps children escape the cycle of poverty and opens up a world of possibilities. Educated children are more likely to secure better jobs, support their families and contribute positively to society.",
+    "<i>Building Stronger Communities.</i> Education is a powerful tool for community development. When children are educated, their families and communities benefit as well. Your donation helps create educated communities that are better equipped to tackle social and economic challenges.",
+    "<i>Empowering Future Generations.</i> Investing in education is investing in the future. By donating to PEN, you help equip the next generation with the skills and knowledge they need to succeed. Educated individuals are more likely to become leaders, innovators and productive members of society. Your contribution ensures that future generations have the foundation they need to build a brighter, more prosperous future for Pakistan.",
+    "<b>How Your Donation is Utilized</b>",
+    "<i>School Adoption and Renovation.</i> PEN adopts struggling government schools and transforms them into model institutions. This involves renovating school buildings, providing essential facilities and ensuring that the physical environment is conducive to learning. Your donation helps fund these renovations, making schools safer and more welcoming for students.",
+    "<i>Digital Learning Initiatives.</i> PEN integrates digital tools and ICTs to enhance the learning experience. This includes providing computers, smart boards and other digital resources that make education more interactive and engaging. Your support helps bring these cutting-edge technologies to classrooms, bridging the digital divide and preparing students for the modern world.",
+    "<i>Teacher Training and Development.</i> A significant portion of donations goes towards the professional development of teachers. PEN offers comprehensive training programs that equip teachers with the latest educational techniques and technologies. This ensures that teachers are well prepared to deliver high-quality education, directly benefiting students’ learning outcomes.",
+    "<b>Success Stories</b>",
+    "<i>Transforming Education in Rural Areas.</i> One of the most inspiring aspects of PEN’s work is its impact on rural communities. In many remote areas, children who previously had no access to quality education are now thriving in PEN-adopted schools. The transformation in these schools is evident, with improved infrastructure, motivated teachers and engaged students. These success stories highlight the power of education to change lives and uplift entire communities.",
+    "<i>Empowering Girls Through Education.</i> PEN places a strong emphasis on promoting gender equality in education. In many parts of Pakistan, girls face significant barriers to education. PEN’s initiatives have successfully increased enrolment rates for girls, providing them with the same opportunities as boys. By supporting PEN, you help empower young girls, giving them the chance to achieve their full potential and contribute to society.",
+    "<b>How to Donate</b>",
+    "<i>Online Donations.</i> Donating to PEN is easy and convenient. You can make a secure online donation through the organization’s website. Your contribution, no matter how small, makes a big difference in the lives of underprivileged children.",
+    "<i>Sponsorship Programs.</i> PEN offers various sponsorship programs that allow you to support specific aspects of its work. Whether you want to sponsor a child’s education, a teacher’s training or a school renovation project, there are options to suit your preferences.",
+    "<i>Corporate Partnerships.</i> Businesses can also play a crucial role in supporting PEN’s mission. Corporate partnerships provide an opportunity for companies to contribute to social responsibility initiatives while making a significant impact. By partnering with PEN, businesses can help transform the education landscape in Pakistan.",
+    "Donating to the Progressive Education Network is a powerful way to make a difference in the lives of underprivileged children in Pakistan. Your donation helps address the lack of education, modernize the public education system and provide free, quality education to those who need it most. By supporting PEN, you contribute to a cause that not only changes individual lives but also builds stronger communities and empowers future generations.",
+    "Education is a fundamental right, and every child deserves the chance to learn and grow. Donate now to PEN and be a part of this transformative journey. Your generosity can help create a brighter, more equitable future for Pakistan."
    ],
    "source": null,
    "source_url": "https://pen.org.pk/why-donate-to-progressive-education-network/",
-   "position": 9
+   "position": 15
   }
  ],
  "faqs": [
   {
    "question": "What is PEN?",
-   "answer": "A nonprofit that strengthens public education through school partnerships, resources and teaching support.",
+   "answer": "A non-profit company registered with SECP under Section 42 of the Companies Ordinance 1984, certified by the Pakistan Center for Philanthropy and ISO 9001. PEN adopts under-performing public schools through a public-private partnership with district governments for ten years and upgrades their academics and infrastructure.",
    "position": 1
   },
   {
-   "question": "Why work with government schools?",
-   "answer": "Existing public schools reach underserved children. PEN focuses on improving teaching and basic facilities.",
+   "question": "How do you ensure the system is implemented as planned nationwide?",
+   "answer": "Monitoring teams visit adopted schools daily; a third party evaluates schools annually; the Pakistan Center for Philanthropy audits governance, finances and program delivery.",
    "position": 2
   },
   {
-   "question": "How is progress monitored?",
-   "answer": "Teams visit schools and review attendance, teaching, facilities and student learning.",
+   "question": "Who bears the Head Office and staff expenses?",
+   "answer": "PEN’s Founders bear Head Office costs, staff salaries and operations for the 27 government schools initially adopted as a proof of concept.",
    "position": 3
   },
   {
    "question": "How does PEN measure impact?",
-   "answer": "Through enrolment, retention, assessments, teacher development and the provision of school facilities.",
+   "answer": "Through nine indicators (enrolment, retention, student–teacher ratio, assessment results, teacher training hours, teacher attendance, pedagogical skills, co-curricular participation and basic facilities). Donors receive quarterly reports.",
    "position": 4
   },
   {
-   "question": "Who supports PEN?",
-   "answer": "Founders, individual donors and corporate partners contribute to its work.",
+   "question": "Does PEN develop students’ character and leadership?",
+   "answer": "Yes, through student committees and co-curricular activities: health and hygiene training, sports, debates, creative writing, Naat and Qirat competitions, field trips and mentoring.",
    "position": 5
+  },
+  {
+   "question": "Does PEN work only in some geographical areas?",
+   "answer": "No, PEN works nationwide. It started in Lahore and Karachi, where the Board is based.",
+   "position": 6
+  },
+  {
+   "question": "How does PEN improve school infrastructure?",
+   "answer": "By building and renovating classrooms and toilets, and providing water coolers, furniture, electrical upgrades, painting and repairs, landscaping, early childhood rooms with computers, and cleaners for primary schools.",
+   "position": 7
+  },
+  {
+   "question": "How does PEN improve academic standards?",
+   "answer": "Through the Teachers’ Professional Development Program (TPDP), which trains all teaching faculty (head teachers and teachers); by adding teachers to reduce class sizes; and by providing academic resources such as teaching kits, enrolment drives, computer/IT labs and daily school monitoring. The focus areas are pedagogy, out-of-school enrolment, early childhood education, computer education and character building.",
+   "position": 8
+  },
+  {
+   "question": "Why does PEN work with public schools?",
+   "answer": "Public schools serve low-income families but lag behind private schools; students fall 1.5–2.5 years behind by Class III and many drop out before Class V. PEN focuses on the primary level for the highest return on investment.",
+   "position": 9
+  },
+  {
+   "question": "Are travel, fundraising dinners and promotion paid from donations?",
+   "answer": "The annual fundraising dinner is paid for by an anonymous donor. Travel for school operations is funded by donations; other travel is not paid by PEN.",
+   "position": 10
+  },
+  {
+   "question": "Who are the people behind PEN?",
+   "answer": "Seven close friends founded PEN in 2005: educationalists, bankers, professionals and businessmen.",
+   "position": 11
+  },
+  {
+   "question": "What percentage of donations goes to running schools?",
+   "answer": "All donations are used to upgrade public schools; administrative costs are sponsored by the Founders and core supporters.",
+   "position": 12
+  },
+  {
+   "question": "Where does PEN receive its funds from?",
+   "answer": "From the Founders, their friends and families; several companies also sponsor interventions.",
+   "position": 13
+  },
+  {
+   "question": "Do the Directors derive any monetary benefit from PEN?",
+   "answer": "No. The Board of Directors and the Chief Executive derive no monetary or other benefits or facilities.",
+   "position": 14
   },
   {
    "question": "Can I volunteer?",
    "answer": "Yes. Visit the volunteer page for application requirements and the official application form.",
-   "position": 6
+   "position": 15
   },
   {
    "question": "How can I donate?",
    "answer": "Choose a sponsorship option or use PEN’s official donation page for current payment instructions.",
-   "position": 7
+   "position": 16
   }
  ],
  "schools": [
@@ -3130,62 +3326,68 @@
  "team": [
   {
    "name": "Omar Khayyam Sheikh",
-   "role": "Chairman · CEO, Hadayat & Co.",
+   "role": "Chairman BOD · CEO, Hadayat & Co. · B.A., Columbia University; E.M.B.A., LUMS",
    "image": "/images/Omer-Khayyam-ezgif.com-resize.png",
    "position": 1
   },
   {
    "name": "Ahsan Imran Sheikh",
-   "role": "CEO, Millat Equipment Ltd.",
+   "role": "CEO, Millat Equipment Ltd. · B.Eng., UET Lahore; Master of Administrative Science, PU Lahore; M.B.A. (US)",
    "image": "/images/Imran-Shaikh-ezgif.com-resize-1.png",
    "position": 2
   },
   {
-   "name": "Muhammad Farooq Naseem",
-   "role": "Chairman & CEO, DWP Group",
-   "image": "/images/Farooq-Naseem-ezgif.com-resize.png",
+   "name": "Arif Nazir Butt",
+   "role": "Founder, Dean, SDSB, LUMS · Professor at the Suleman Dawood School of Business at LUMS",
+   "image": "/images/pen-logo-simple.png",
    "position": 3
   },
   {
    "name": "Nadeem Babar",
-   "role": "CEO, Orient Power Company",
+   "role": "CEO, Orient Power Company Pvt. Ltd. · B.A. and B.S., Columbia University; M.S., Stanford University",
    "image": "/images/Nadeem-Babar-ezgif.com-resize-1.png",
    "position": 4
   },
   {
    "name": "Adnan Asdar Ali",
-   "role": "CEO, Multinet Pakistan",
+   "role": "CEO, Multinet Pakistan Pvt. Ltd. · B.S. and M.S., University of Wisconsin",
    "image": "/images/Adnan-Asdar.png",
    "position": 5
   },
   {
    "name": "Dr. Shujaat Nadeem",
-   "role": "International & Strategy, The Saudi National Bank",
+   "role": "Group Head, International & Strategy, The Saudi National Bank · B.Sc., M.Sc. and Ph.D., MIT",
    "image": "/images/Shujaat-Nadeem-ezgif.com-resize.png",
    "position": 6
   },
   {
    "name": "Agha Shahid Majeed Khan",
-   "role": "Senior Managing Partner, Agha Shahid & Associates",
+   "role": "Senior Managing Partner, Agha Shahid & Associates · B.Sc. (Aero-Sc), Punjab; LL.B., Karachi; Master in Administrative Sciences, Punjab; Master of Commerce in Marketing, Strathclyde (Glasgow)",
    "image": "/images/Aagha-Shahid.png",
    "position": 7
   },
   {
    "name": "Salman Akhtar",
-   "role": "Founder & Co-CEO, Techlogix",
+   "role": "Director PEN · Founder and Co-CEO, Techlogix · M.S., Electrical Engineering and Computer Science, MIT",
    "image": "/images/Salman-Akhtar.png",
    "position": 8
+  },
+  {
+   "name": "Samar Masood",
+   "role": "Director PEN · High Court of Pakistan · LLM, University of Chicago; LLB, School of Oriental & African Studies",
+   "image": "/images/pen-logo-simple.png",
+   "position": 9
   }
  ],
  "settings": {
   "social_media": [
    {
     "label": "Facebook",
-    "href": null
+    "href": "https://www.facebook.com/PENPK"
    },
    {
     "label": "Instagram",
-    "href": null
+    "href": "https://www.instagram.com/penpk2005"
    },
    {
     "label": "TikTok",
@@ -3197,7 +3399,7 @@
    },
    {
     "label": "X / Twitter",
-    "href": null
+    "href": "https://twitter.com/penpk"
    },
    {
     "label": "YouTube",
@@ -3234,7 +3436,7 @@
    "hero_caption": "A smile. A school. A new beginning.",
    "stats_kicker": "ONE MISSION.",
    "stats_heading": "Thousands of possibilities.",
-   "stats_note": "Figures published on PEN’s homepage.",
+   "stats_note": "Figures from PEN’s approved website content.",
    "about_image": "/images/IMG_4631.jpg",
    "about_since": "2005",
    "about_heading": "Potential is everywhere.",
@@ -3258,17 +3460,17 @@
    "story_heading": "Potential is everywhere.",
    "story_highlight": "Opportunity should be too.",
    "story_text": [
-    "Progressive Education Network is a professionally managed nonprofit working to bring free, quality education to children from underserved communities in Pakistan.",
-    "Since 2005, PEN has adopted public schools and supported better teaching, school facilities and digital learning. Teachers, families and supporters help turn that purpose into everyday opportunities to learn."
+    "Progressive Education Network (PEN) is a professionally managed, non-profit organization set up in 2005 to provide free quality education by adopting floundering government schools and modernizing the public education system through digital interventions for students from underprivileged backgrounds.",
+    "PEN was founded by seven close friends in 2005: educationalists, bankers, professionals and businessmen. It started by adopting schools in Lahore and Karachi, where the Board of Directors is based; these schools were funded by the Board as a proof of concept.",
+    "PEN is a non-profit company registered with the Securities and Exchange Commission of Pakistan (SECP) under Section 42 of the Companies Ordinance 1984. It is certified by the Pakistan Center for Philanthropy (PCP) and ISO 9001 for compliance with best practices in internal governance, financial management and program delivery."
    ],
    "ceo_photo": "/images/ceo-ezgif.com-resize.jpg",
    "ceo_name": "Dr. Muhammad Najeeb Khan",
    "ceo_role": "CEO, Progressive Education Network",
    "ceo_heading": "Unlocking potential, together.",
    "ceo_message": [
-    "In his published message, Dr. Muhammad Najeeb Khan describes PEN’s purpose as the holistic development of children in public schools.",
-    "His priorities include better learning environments, improved school infrastructure and close collaboration with teachers, communities and partners.",
-    "The message emphasises responsible use of funds, transparency and accountability across management and school teams, with children’s academic progress at the centre of the work."
+    "As CEO of Progressive Education Network (PEN), I feel consciously thrilled to achieve its challenging objectives. PEN envisions to create a conducive learning environment, improving school infrastructure, imparting quality education and transforming the minds of teachers and children. The holistic development of children studying in public schools is the ultimate mission of PEN.",
+    "PEN Management and school staff are committed to carry out their roles with openness and efficiency. I would like to emphasize accountability and transparency for my managers, teachers, and administrative staff. It is our prime responsibility to ensure that funds are prudently utilized and activities are effectively implemented for the sake of achieving academic success. The essence of my role as CEO of PEN is not limited to administrative tasks, but extends to work collaboratively with all the stakeholders and unleash the potential of children, teachers and the public sector at large."
    ],
    "ceo_source_url": "https://pen.org.pk/ceo-message/"
   },
@@ -3276,7 +3478,7 @@
    "child_title": "Sponsor a child",
    "child_amount": 30000,
    "max_children": 1000,
-   "account_title": "Progressive Education Network"
+   "account_title": "Progressive Education Network - Covid19"
   }
  },
  "collections": {
@@ -3333,17 +3535,17 @@
   ],
   "impact_stats": [
    {
-    "value": 530,
+    "value": 480,
     "label": "Adopted schools",
     "icon": "school"
    },
    {
-    "value": 90301,
+    "value": 45408,
     "label": "Enrolled students",
     "icon": "students"
    },
    {
-    "value": 27,
+    "value": 26,
     "label": "Districts across Pakistan",
     "icon": "districts"
    }
@@ -3498,32 +3700,46 @@
   "purpose_cards": [
    {
     "title": "Our mission",
-    "text": "Support the holistic development of children in public schools through quality education, stronger teaching and better learning environments."
+    "text": "To provide free and quality education to all children, aiming to achieve a literate, developed, prosperous and enlightened Pakistani nation that plays a responsible role in the world. PEN strives to create a conducive school environment that nurtures ethical, socially responsible and forward-looking future citizens of Pakistan, with the help of trained and compassionate teachers dedicated to nation-building through quality education."
    },
    {
-    "title": "Our vision",
-    "text": "Public schools where children can learn and thrive, supported by improved facilities, inspired teachers and opportunities to grow."
+    "title": "Our goal",
+    "text": "By adopting technology and modern techniques in teaching and learning, PEN aims to have more than one million children in PEN-adopted schools and to reach at least five million children as regular users of PEN-technology educational tools."
    }
   ],
   "journey": [
    {
     "year": "2005",
-    "title": "A shared beginning",
-    "text": "PEN is established to bring free, quality education to underserved children through public-school adoption.",
+    "title": "PEN established",
+    "text": "Company inception. PEN established.",
     "href": null,
     "label": null
    },
    {
+    "year": "2010",
+    "title": "PEN Adoption Model initiated",
+    "text": "23 schools adopted in Lahore, and one tent school converted into PEN Pakpur Girls High School, Shahgarh, Muzaffargarh.",
+    "href": "/our-work#pen",
+    "label": "Explore the PEN model"
+   },
+   {
+    "year": "2016",
+    "title": "PEIMA Project",
+    "text": "PEN begins its public-private partnership with the Punjab Education Initiatives Management Authority.",
+    "href": "/our-work#peima",
+    "label": "Explore the PEIMA model"
+   },
+   {
     "year": "2019",
-    "title": "Learning beyond the classroom",
-    "text": "PEN Academy introduces a collective digital-learning initiative for students and teachers.",
+    "title": "PEN Academy launched",
+    "text": "PEN Academy launched, a collective impact initiative using ICTs.",
     "href": "/pen-academy",
     "label": "Discover PEN Academy"
    },
    {
-    "year": "2022",
-    "title": "Growing with communities",
-    "text": "PEN reports expansion to more than 27 districts in its published organisational timeline.",
+    "year": "Expansion",
+    "title": "More than 26 districts",
+    "text": "Expanded to more than 26 districts; multiple community development projects started for the welfare and grooming of marginalized children.",
     "href": "/explore-our-schools",
     "label": "Explore our schools"
    }
@@ -3531,26 +3747,26 @@
   "core_values": [
    {
     "title": "Social responsibility",
-    "summary": "Education is a right. Improving access is a shared responsibility.",
-    "text": "Basic education is a child’s right. We share responsibility for improving access.",
+    "summary": "Basic education is a fundamental right of every child.",
+    "text": "Basic education is a fundamental right of every child. Since the public sector is failing to provide it, intervention by the private sector is a social responsibility of all, in order to develop a modern, forward-looking nation.",
     "icon": "responsibility"
    },
    {
     "title": "Corporate governance",
-    "summary": "Responsible management and oversight guide the work.",
-    "text": "Our work is guided by responsible management and oversight.",
+    "summary": "Transparent, ethical and accountable operations.",
+    "text": "PEN’s operations are transparent, ethical and accountable, ensuring that all activities are conducted with integrity and professionalism. This governance framework builds trust among stakeholders and ensures the sustainability of PEN’s initiatives.",
     "icon": "governance"
    },
    {
     "title": "High impact",
-    "summary": "Focus on classroom learning and improvements that reach children through public schools.",
-    "text": "We focus on changes that improve learning in public school classrooms.",
+    "summary": "Reach the masses through the public school system, with the focus on the classroom.",
+    "text": "The interventions must be high impact and reach the masses through the public school system. While maintaining a minimum acceptable standard of physical facilities, the focus is on what is going on in the classroom.",
     "icon": "impact"
    },
    {
     "title": "Radical transparency",
-    "summary": "Openness and information sharing keep stakeholders connected.",
-    "text": "We value openness and sharing information with stakeholders.",
+    "summary": "Accountable to all stakeholders, sharing all information with them.",
+    "text": "PEN keeps itself accountable to all stakeholders and shares all information with them.",
     "icon": "transparency"
    }
   ],
@@ -3577,21 +3793,28 @@
     "title": "PEIMA model",
     "tag": "PUBLIC–PRIVATE PARTNERSHIP",
     "image": "/images/modelschoolpic1-ezgif.com-resize-1.jpg",
-    "text": "Managing partner schools, strengthening teaching, and improving facilities through a partnership with Punjab Education Initiatives Management Authority."
+    "text": "PEN works with PEIMA (Punjab Education Initiatives Management Authority) under a public-private partnership agreement and improves the quality of education in 100 schools located in 12 districts of Punjab. PEN has exclusive management of these schools and converts them into model institutions through quality interventions and the provision of missing facilities, teaching faculty and support staff. PEN also establishes computer and science labs and libraries, along with teacher training and mentoring support to school management."
+   },
+   {
+    "anchor": "pef",
+    "title": "PEF partnership (PSRP-1 and PSRP-2)",
+    "tag": "PUBLIC–PRIVATE PARTNERSHIP",
+    "image": "/images/IMG_4704-min-scaled.jpg",
+    "text": "PEN partners with the Punjab Education Foundation (PEF) under a public-private partnership framework. Through PSRP-1, PEN manages schools across six districts of Punjab; under PSRP-2, it oversees 62 schools across three districts. PEN ensures essential facilities, qualified teaching and support staff, modern libraries and digital learning classrooms, and strengthens teaching and school leadership through structured training and mentoring."
    },
    {
     "anchor": "pen",
     "title": "PEN model",
     "tag": "STRONGER PUBLIC SCHOOLS",
     "image": "/images/IMG_4701-1-min-scaled.jpg",
-    "text": "Supporting government-managed schools with resources and better learning environments."
+    "text": "PEN adopts low-performing public schools and applies quality interventions to improve teaching and learning, providing missing facilities and creating a conducive environment."
    },
    {
     "anchor": "non-formal",
     "title": "Non-formal education",
     "tag": "A SECOND CHANCE TO LEARN",
     "image": "/images/Non-Formal-Education-min-scaled.jpg",
-    "text": "Flexible schooling helps working and out-of-school children return to learning."
+    "text": "Gives a second chance of schooling to vulnerable children who have dropped out or never attended school (including the Non-Formal Evening School Program)."
    }
   ],
   "interventions": [
@@ -3624,30 +3847,34 @@
    {
     "page": "pen-academy",
     "image": "/images/IMG_958330-1-scaled.jpg",
-    "title": "A classroom, wherever you are.",
+    "title": "Free quality education for every child, anytime, anywhere.",
     "text": [
-     "PEN Academy brings digital educational resources to students, teachers and parents. Its portal organises learning by grade and subject, aligned with the Punjab curriculum.",
-     "Explore video lessons, practice material and resources through the learning portal and YouTube channel."
+     "PEN Academy is an initiative of PEN, launched in 2019, to improve K-12 learning across Pakistan through technology. We offer short video lessons, games, quizzes, stories and exercises for students, teachers and parents, all following the Punjab curriculum. Everything is 100% free.",
+     "<b>E-portal:</b> Student Pack, Teacher Pack, Parents Pack, Textbooks, Health &amp; Hygiene, Games, Quizzes, Stories, Exams and Results.",
+     "<b>LCD learning:</b> Our video lessons can be played on LCD screens in classrooms, so teachers can explain concepts visually and the whole class can learn together.",
+     "<b>Watch on YouTube:</b> youtube.com/penacademypk → Playlists → choose your class and subject.",
+     "<b>Learn. Teach. Grow. It’s all free.</b>"
     ],
     "points": [
-     "Grade-wise and subject-wise lessons",
-     "Resources for learners and educators",
-     "Free access to learning content"
+     "Short & long video lessons organized by grade and subject",
+     "Exercises and materials for students and teachers",
+     "LCD-ready lessons for classrooms"
     ],
-    "cta_label": "Visit PEN Academy",
+    "cta_label": "Visit the E-Portal",
     "cta_href": "https://penacademy.pk/"
    },
    {
     "page": "teacher-training",
     "image": "/images/training-img.jpg",
-    "title": "Confidence in every classroom.",
+    "title": "Teachers’ Professional Development Program (TPDP)",
     "text": [
-     "PEN supports teachers through training and ongoing mentoring."
+     "PEN’s Training Department prepares PEN teachers before they enter classrooms, building their confidence and equipping them with the skills to deliver effective lessons. PEN trains teachers and head teachers and invests in their professional development in modern teaching methodologies and tools.",
+     "PEN also ran an Online Teachers’ Professional Development Program during Covid-19 (Summer 2019–Winter 2020)."
     ],
     "points": [
-     "Pre-service and in-service training",
-     "Practical classroom methods",
-     "Ongoing mentoring and refresher support"
+     "Training before teachers enter classrooms",
+     "Training for teachers and head teachers",
+     "Modern teaching methodologies and tools"
     ],
     "cta_label": "Connect with PEN",
     "cta_href": "/contact-us"
@@ -3655,14 +3882,16 @@
    {
     "page": "academics",
     "image": "/images/IMG_4631.jpg",
-    "title": "Good resources. Better learning.",
+    "title": "Academic support",
     "text": [
-     "PEN develops lesson plans and learning materials, alongside support for school libraries and computer labs."
+     "The Academic Department is responsible for ensuring quality education in PEN-adopted public schools. Its key responsibilities include designing the scheme of studies, preparing the Annual Academic and Co-Curricular Calendars, and developing Formative and Summative Assessments for students’ evaluation, PEC results and data compilation.",
+     "The department also launches subject-based projects and provides support in the form of additional teachers to reduce class sizes, academic resources and teaching kits, enrolment drives, computer and IT labs, early childhood education, and daily classroom observations and school monitoring."
     ],
     "points": [
-     "Lesson planning and teaching resources",
-     "Activity books for primary classes",
-     "Co-curricular learning opportunities"
+     "Scheme of studies and academic calendars",
+     "Formative and summative assessments",
+     "Subject-based projects and teaching kits",
+     "Daily classroom observations and school monitoring"
     ],
     "cta_label": "Explore activity books",
     "cta_href": "/pen-activity-books"
@@ -3670,14 +3899,13 @@
    {
     "page": "scholarships",
     "image": "/images/IMG_3496.jpg",
-    "title": "Support for the next chapter.",
+    "title": "100 Scholarship Program",
     "text": [
-     "The PEN 100 Scholarship Program helps students facing financial barriers continue their studies."
+     "Funded directly by the PEN Board of Directors, the 100 Scholarship Program provides financial assistance to students who have difficulty pursuing their studies due to financial constraints."
     ],
     "points": [
-     "Support for deserving students",
-     "Encouraging academic potential",
-     "Funded by PEN’s Board of Directors"
+     "Funded by PEN’s Board of Directors",
+     "Financial assistance for students facing financial constraints"
     ],
     "cta_label": "Ask about the programme",
     "cta_href": "/contact-us"
@@ -3685,67 +3913,37 @@
   ],
   "ongoing_programmes": [
    {
-    "anchor": "public-school-adoption",
-    "title": "Public-School Adoption",
-    "description": "School improvement, access to education and support for disadvantaged children.",
+    "anchor": "khana-program",
+    "title": "Khana Program",
+    "description": "Launched to combat learning poverty caused by malnutrition, as many students arrive without a nutritious breakfast. The program provides a midday meal. Donor: Mr. Jawad Adil, CEO, Excel Engineering Pvt. Ltd. Beneficiary: Government Elementary School Keer Kalan, Township, Lahore. Implementing partner: Allah Wally Trust.",
     "themes": [
-     "quality-education",
-     "school-infrastructure"
-    ],
-    "icon": "school",
-    "link_href": "/our-work#pen",
-    "link_label": "Explore the PEN model",
-    "resource_title": "Find our schools",
-    "resource_href": "/explore-our-schools"
-   },
-   {
-    "anchor": "peima-partnership",
-    "title": "PEIMA Partnership Model",
-    "description": "Management and quality improvement of public schools in Punjab.",
-    "themes": [
-     "quality-education",
-     "school-infrastructure"
-    ],
-    "icon": "handshake",
-    "link_href": "/our-work#peima",
-    "link_label": "Explore the PEIMA model",
-    "resource_title": "Browse the school directory",
-    "resource_href": "/explore-our-schools"
-   },
-   {
-    "anchor": "non-formal-education",
-    "title": "Non-Formal Education (NFE)",
-    "description": "Second-chance education for out-of-school and working children.",
-    "themes": [
-     "quality-education",
-     "inclusive-education"
+     "community-wellbeing"
     ],
     "icon": "users",
-    "link_href": "/our-work#non-formal",
-    "link_label": "Discover non-formal education",
-    "resource_title": "Speak to our team",
-    "resource_href": "/contact-us"
+    "link_href": "/donate-now",
+    "link_label": "Support our programmes",
+    "resource_title": null,
+    "resource_href": null
    },
    {
-    "anchor": "teacher-training",
-    "title": "Teacher Training",
-    "description": "Pre-service, in-service and refresher training, alongside mentoring and professional development.",
+    "anchor": "joy-of-reading",
+    "title": "Joy of Reading: books gifted by Providentia",
+    "description": "A CSR partnership with Providentia distributing books (phonics, science and world literature) to PEN’s most underprivileged schools.",
     "themes": [
-     "teacher-development"
+     "quality-education"
     ],
-    "icon": "graduation",
-    "link_href": "/teacher-training",
-    "link_label": "Explore teacher development",
-    "resource_title": "Browse PEN publications",
-    "resource_href": "/publications"
+    "icon": "book",
+    "link_href": "/our-donors-supporters",
+    "link_label": "Our supporters",
+    "resource_title": null,
+    "resource_href": null
    },
    {
-    "anchor": "academic-development",
-    "title": "Academic Development",
-    "description": "Lesson plans, activity books, teaching resources and student assessments.",
+    "anchor": "read-is-need",
+    "title": "Read Is Need and Aao Urdu Parhna Seekhein",
+    "description": "To enhance English and Urdu reading skills from the baseline classes (targeting Grades 1 and 2), PEN introduced the English Reading Project and the Urdu Reading Project in its adopted schools.",
     "themes": [
-     "quality-education",
-     "teacher-development"
+     "quality-education"
     ],
     "icon": "book",
     "link_href": "/academics",
@@ -3754,9 +3952,48 @@
     "resource_href": "/pen-activity-books"
    },
    {
-    "anchor": "pen-academy",
-    "title": "PEN Academy",
-    "description": "Digital learning content, educational technology and online learning resources.",
+    "anchor": "magic-of-science",
+    "title": "Magic of Science (Science Project)",
+    "description": "To build clarity of science concepts through daily experiences, scientific experiments, recycling and general science knowledge, PEN introduced the Magic of Science project for Grade 3 in all PEN-adopted schools.",
+    "themes": [
+     "quality-education"
+    ],
+    "icon": "search",
+    "link_href": "/academics",
+    "link_label": "Discover academic support",
+    "resource_title": null,
+    "resource_href": null
+   },
+   {
+    "anchor": "mastering-the-math",
+    "title": "Mastering the Math (Math Project)",
+    "description": "Mental math is an adventure. To help students master all mathematics concepts and drills, PEN introduced this project for the primary level in all PEN-adopted schools.",
+    "themes": [
+     "quality-education"
+    ],
+    "icon": "book",
+    "link_href": "/academics",
+    "link_label": "Discover academic support",
+    "resource_title": null,
+    "resource_href": null
+   },
+   {
+    "anchor": "bridging-barriers",
+    "title": "Bridging Barriers: LUMS Community Service Society (LCSS)",
+    "description": "PEN collaborates with the Lahore University of Management Sciences (LUMS) on this project, which focuses on making quality education, awareness and opportunities more accessible to underprivileged students at PEN-adopted schools in the Lahore cluster.",
+    "themes": [
+     "inclusive-education"
+    ],
+    "icon": "handshake",
+    "link_href": "/contact-us",
+    "link_label": "Partner with PEN",
+    "resource_title": null,
+    "resource_href": null
+   },
+   {
+    "anchor": "lcd-installation",
+    "title": "LCD installation",
+    "description": "PEN installed LCD multimedia screens in 60 schools across its primary and secondary clusters (PEIMA and PSRP-I), bringing PEN Academy’s digital lectures straight into the classroom.",
     "themes": [
      "digital-learning"
     ],
@@ -3767,31 +4004,30 @@
     "resource_href": "https://penacademy.pk/"
    },
    {
-    "anchor": "scholarships",
-    "title": "Scholarships",
-    "description": "Financial support for academically strong students from marginalized families.",
+    "anchor": "co-curricular-program",
+    "title": "Co-curricular program",
+    "description": "Builds confidence, decision-making, communication and leadership. Activities include national and international day celebrations, Cancer Awareness, Polio Vaccination, Digitalization, Budding Writers (creative writing in Urdu and English), Math Drills, Sports Gala and Competitions, Cultural Day, Health & Hygiene, Students’ Week (debates, speeches, poetry, singing, skits, quiz and art competitions), Quaid-e-Azam Day, Teachers’ Day and Allama Iqbal-themed competitions.",
     "themes": [
-     "quality-education",
-     "inclusive-education"
+     "community-wellbeing"
     ],
-    "icon": "graduation",
-    "link_href": "/scholarships",
-    "link_label": "Explore the scholarship programme",
-    "resource_title": "Ask about scholarships",
-    "resource_href": "/contact-us"
+    "icon": "users",
+    "link_href": "/news",
+    "link_label": "Latest news",
+    "resource_title": null,
+    "resource_href": null
    },
    {
-    "anchor": "monitoring-evaluation",
-    "title": "Monitoring and Evaluation",
-    "description": "Monitoring attendance, retention, classroom quality, teacher performance and school facilities.",
+    "anchor": "dettol-school-program",
+    "title": "Dettol School Program",
+    "description": "A hygiene program to build lifelong habits and reduce health-related absenteeism (Sindh and Balochistan schools).",
     "themes": [
-     "research-impact"
+     "community-wellbeing"
     ],
-    "icon": "search",
-    "link_href": "/what-we-do#research-impact",
-    "link_label": "Explore research and learning",
-    "resource_title": "Read our publications",
-    "resource_href": "/publications"
+    "icon": "school",
+    "link_href": "/contact-us",
+    "link_label": "Connect with PEN",
+    "resource_title": null,
+    "resource_href": null
    }
   ],
   "upcoming_priorities": [
@@ -4049,15 +4285,9 @@
   "bank_accounts": [
    {
     "name": "Samba Bank Limited",
-    "number": "2000287237",
-    "iban": "PK67SAMB0000002000287237",
+    "number": "2000825207",
+    "iban": "PK45SAMB0000002000825207",
     "swift": "SAMBPKKA"
-   },
-   {
-    "name": "Bank Alfalah Limited",
-    "number": "5501-5000450414",
-    "iban": "PK19ALFH5501005000450414",
-    "swift": null
    }
   ],
   "giving_enquiries": [
@@ -4094,15 +4324,15 @@
   ],
   "published_impact": [
    {
-    "value": "530",
+    "value": "480",
     "label": "Adopted schools"
    },
    {
-    "value": "90,301",
+    "value": "45,408",
     "label": "Enrolled students"
    },
    {
-    "value": "27",
+    "value": "26",
     "label": "Districts across Pakistan"
    }
   ],

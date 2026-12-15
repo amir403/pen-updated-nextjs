@@ -1,23 +1,25 @@
 // Editorial summaries of PEN's published About, CEO Message and Core Values pages.
 export type PurposeCard={title:string;text:string};
 export const purposeCards:PurposeCard[] = [
-  {title:'Our mission',text:'Support the holistic development of children in public schools through quality education, stronger teaching and better learning environments.'},
-  {title:'Our vision',text:'Public schools where children can learn and thrive, supported by improved facilities, inspired teachers and opportunities to grow.'},
+ {"title": "Our mission", "text": "To provide free and quality education to all children, aiming to achieve a literate, developed, prosperous and enlightened Pakistani nation that plays a responsible role in the world. PEN strives to create a conducive school environment that nurtures ethical, socially responsible and forward-looking future citizens of Pakistan, with the help of trained and compassionate teachers dedicated to nation-building through quality education."},
+ {"title": "Our goal", "text": "By adopting technology and modern techniques in teaching and learning, PEN aims to have more than one million children in PEN-adopted schools and to reach at least five million children as regular users of PEN-technology educational tools."},
 ];
 export type JourneyItem={year:string;title:string;text:string;href?:string|null;label?:string|null};
 export const journey:JourneyItem[] = [
-  {year:'2005',title:'A shared beginning',text:'PEN is established to bring free, quality education to underserved children through public-school adoption.'},
-  {year:'2019',title:'Learning beyond the classroom',text:'PEN Academy introduces a collective digital-learning initiative for students and teachers.',href:'/pen-academy',label:'Discover PEN Academy'},
-  {year:'2022',title:'Growing with communities',text:'PEN reports expansion to more than 27 districts in its published organisational timeline.',href:'/explore-our-schools',label:'Explore our schools'},
+ {"year": "2005", "title": "PEN established", "text": "Company inception. PEN established.", "href": null, "label": null},
+ {"year": "2010", "title": "PEN Adoption Model initiated", "text": "23 schools adopted in Lahore, and one tent school converted into PEN Pakpur Girls High School, Shahgarh, Muzaffargarh.", "href": "/our-work#pen", "label": "Explore the PEN model"},
+ {"year": "2016", "title": "PEIMA Project", "text": "PEN begins its public-private partnership with the Punjab Education Initiatives Management Authority.", "href": "/our-work#peima", "label": "Explore the PEIMA model"},
+ {"year": "2019", "title": "PEN Academy launched", "text": "PEN Academy launched, a collective impact initiative using ICTs.", "href": "/pen-academy", "label": "Discover PEN Academy"},
+ {"year": "Expansion", "title": "More than 26 districts", "text": "Expanded to more than 26 districts; multiple community development projects started for the welfare and grooming of marginalized children.", "href": "/explore-our-schools", "label": "Explore our schools"},
 ];
 export type CoreValue={title:string;summary:string;text:string;icon:string};
 /** Icon keys for values; each maps to one icon on the About page and one on the Core Values page. */
 export const valueIcons=['responsibility','governance','impact','transparency','community','learning'] as const;
 export const coreValues:CoreValue[] = [
-  {title:'Social responsibility',summary:'Education is a right. Improving access is a shared responsibility.',text:'Basic education is a child’s right. We share responsibility for improving access.',icon:'responsibility'},
-  {title:'Corporate governance',summary:'Responsible management and oversight guide the work.',text:'Our work is guided by responsible management and oversight.',icon:'governance'},
-  {title:'High impact',summary:'Focus on classroom learning and improvements that reach children through public schools.',text:'We focus on changes that improve learning in public school classrooms.',icon:'impact'},
-  {title:'Radical transparency',summary:'Openness and information sharing keep stakeholders connected.',text:'We value openness and sharing information with stakeholders.',icon:'transparency'},
+ {"title": "Social responsibility", "summary": "Basic education is a fundamental right of every child.", "text": "Basic education is a fundamental right of every child. Since the public sector is failing to provide it, intervention by the private sector is a social responsibility of all, in order to develop a modern, forward-looking nation.", "icon": "responsibility"},
+ {"title": "Corporate governance", "summary": "Transparent, ethical and accountable operations.", "text": "PEN’s operations are transparent, ethical and accountable, ensuring that all activities are conducted with integrity and professionalism. This governance framework builds trust among stakeholders and ensures the sustainability of PEN’s initiatives.", "icon": "governance"},
+ {"title": "High impact", "summary": "Reach the masses through the public school system, with the focus on the classroom.", "text": "The interventions must be high impact and reach the masses through the public school system. While maintaining a minimum acceptable standard of physical facilities, the focus is on what is going on in the classroom.", "icon": "impact"},
+ {"title": "Radical transparency", "summary": "Accountable to all stakeholders, sharing all information with them.", "text": "PEN keeps itself accountable to all stakeholders and shares all information with them.", "icon": "transparency"},
 ];
 export type AccountabilityLink={title:string;text:string;href:string};
 export const accountabilityLinks:AccountabilityLink[] = [
@@ -35,11 +37,11 @@ export const aboutText:AboutText = {
   story_since:'2005',
   story_heading:'Potential is everywhere.',
   story_highlight:'Opportunity should be too.',
-  story_text:['Progressive Education Network is a professionally managed nonprofit working to bring free, quality education to children from underserved communities in Pakistan.','Since 2005, PEN has adopted public schools and supported better teaching, school facilities and digital learning. Teachers, families and supporters help turn that purpose into everyday opportunities to learn.'],
+  story_text:["Progressive Education Network (PEN) is a professionally managed, non-profit organization set up in 2005 to provide free quality education by adopting floundering government schools and modernizing the public education system through digital interventions for students from underprivileged backgrounds.", "PEN was founded by seven close friends in 2005: educationalists, bankers, professionals and businessmen. It started by adopting schools in Lahore and Karachi, where the Board of Directors is based; these schools were funded by the Board as a proof of concept.", "PEN is a non-profit company registered with the Securities and Exchange Commission of Pakistan (SECP) under Section 42 of the Companies Ordinance 1984. It is certified by the Pakistan Center for Philanthropy (PCP) and ISO 9001 for compliance with best practices in internal governance, financial management and program delivery."],
   ceo_photo:'/images/ceo-ezgif.com-resize.jpg',
   ceo_name:'Dr. Muhammad Najeeb Khan',
   ceo_role:'CEO, Progressive Education Network',
   ceo_heading:'Unlocking potential, together.',
-  ceo_message:['In his published message, Dr. Muhammad Najeeb Khan describes PEN’s purpose as the holistic development of children in public schools.','His priorities include better learning environments, improved school infrastructure and close collaboration with teachers, communities and partners.','The message emphasises responsible use of funds, transparency and accountability across management and school teams, with children’s academic progress at the centre of the work.'],
+  ceo_message:["As CEO of Progressive Education Network (PEN), I feel consciously thrilled to achieve its challenging objectives. PEN envisions to create a conducive learning environment, improving school infrastructure, imparting quality education and transforming the minds of teachers and children. The holistic development of children studying in public schools is the ultimate mission of PEN.", "PEN Management and school staff are committed to carry out their roles with openness and efficiency. I would like to emphasize accountability and transparency for my managers, teachers, and administrative staff. It is our prime responsibility to ensure that funds are prudently utilized and activities are effectively implemented for the sake of achieving academic success. The essence of my role as CEO of PEN is not limited to administrative tasks, but extends to work collaboratively with all the stakeholders and unleash the potential of children, teachers and the public sector at large."],
   ceo_source_url:'https://pen.org.pk/ceo-message/',
 };

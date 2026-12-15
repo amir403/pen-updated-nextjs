@@ -1,0 +1,80 @@
+# Builds the Next.js website and uploads it by FTP to the cPanel Node.js app on GoDaddy.
+# Setup and required secrets: docs/DEPLOYMENT-GODADDY.md
+name: Deploy website (frontend)
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "backend/**"
+      - "docs/**"
+      - "**/*.md"
+      - ".github/workflows/deploy-backend.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-frontend
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check FTP settings
+        id: ftp
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+        run: |
+          if [ -z "$FTP_SERVER" ]; then
+            echo "::notice::FTP secrets are not set, so the GoDaddy deploy is skipped. See docs/DEPLOYMENT-GODADDY.md."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.ftp.outputs.ready == 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        if: steps.ftp.outputs.ready == 'true'
+        run: npm ci --no-audit --no-fund
+
+      - name: Build
+        if: steps.ftp.outputs.ready == 'true'
+        run: npm run build:vercel
+        env:
+          # Optional at build time: pages fall back to bundled content and refresh from the API at runtime.
+          PEN_API_URL: ${{ secrets.PEN_API_URL }}
+
+      - name: Assemble the standalone app
+        if: steps.ftp.outputs.ready == 'true'
+        run: |
+          cp -r public .next/standalone/public
+          mkdir -p .next/standalone/.next
+          cp -r .next/static .next/standalone/.next/static
+          # Passenger restarts the app when this file changes.
+          mkdir -p .next/standalone/tmp
+          date -u +%FT%TZ > .next/standalone/tmp/restart.txt
+
+      - name: Upload by FTP
+        if: steps.ftp.outputs.ready == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./.next/standalone/
+          server-dir: ${{ secrets.FRONTEND_FTP_DIR }}
+          state-name: .ftp-deploy-frontend-state.json
+          # Keep the server's own .env and Passenger files out of the sync.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .env*
+            .htaccess

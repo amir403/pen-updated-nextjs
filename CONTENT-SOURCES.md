@@ -10,7 +10,7 @@ Source collection: 13 October 2026.
 - Values: https://pen.org.pk/core-values/
 - FAQs: https://pen.org.pk/faq/
 - Schools: https://pen.org.pk/explore-our-schools/ (268 individual school records extracted; the source directory headline says 507, whereas the homepage counter data says 530. Homepage figures are labelled as published figures.)
-- Homepage HTML counters: 530 schools, 90,301 students, 27 districts. These are not live figures.
+- Homepage HTML counters (13 October 2026): 530 schools, 90,301 students, 27 districts. Replaced in December 2026; see "Approved website content" below.
 - Resources: https://pen.org.pk/publications/, https://pen.org.pk/pen-activity-books/, https://pen.org.pk/corporate-information/
 - Story/article sources match each article slug under https://pen.org.pk/. Display copy is a concise paraphrase, with a link to the original article.
 - Learning portal: https://pen.org.pk/pen-academy/, https://penacademy.pk/
@@ -20,6 +20,49 @@ Source collection: 13 October 2026.
 - Zakat planning reference: https://islamic-relief.org/zakat-calculator/. The tool estimates 2.5% of entered net wealth only after the user supplies a positive current nisab and confirms relevant eligibility/lunar-year conditions. It uses no assumed market prices, makes no claim about PEN's Zakat compliance, and transmits none of the financial inputs.
 - Contact: https://pen.org.pk/contact-us/. The contact form opens a mailto draft and does not claim server submission.
 - Volunteer and careers applications use the official forms at https://pen.org.pk/volunteer/ and https://pen.org.pk/careers/.
+
+## Approved website content (December 2026)
+
+On 15 December 2026 the user supplied `PEN_Website_Content_Proofread.pdf`
+(17 pages, compiled from pen.org.pk, signed by CEO Dr. Muhammad Najeeb Khan).
+It supersedes earlier summaries where the two differ. The user decided each
+conflict listed below.
+
+- About: the story text, five milestones (2005, 2010, 2016, 2019 and expansion to
+  more than 26 districts), mission, goal, CEO message and core-value texts come
+  from the PDF. The corporate-governance value text comes from its blog article.
+  The 2016 milestone gives only "PEIMA Project"; its one-line description is editorial.
+- Impact: 480 schools, 45,408 enrolled students and 26 districts, replacing the
+  homepage counters collected 13 October 2026 (530, 90,301, 27) at the user's
+  choice. The nine indicators and the monitoring description on `/impact` are from the PDF.
+- Founders and directors: nine profiles as listed in the PDF. Muhammad Farooq
+  Naseem was removed and Arif Nazir Butt and Samar Masood were added at the user's
+  choice; these two show the PEN logo until photos are supplied.
+- FAQs: the PDF's fourteen questions, plus the existing volunteer and donation questions.
+- Ongoing programmes: at the user's choice, the nine projects in the PDF replace
+  the eight outline programmes. Focus-area tags, icons and links are editorial.
+- Education models: PEIMA, PEN and NFE texts, plus the PEF partnership (PSRP-1 and
+  PSRP-2), lightly condensed to fit the 600-character limit.
+- Programme pages: PEN Academy, TPDP, academic support and the 100 Scholarship Program.
+- News: Annual Fundraising 2025, IPAC visit to Sheikhupura, Sindh Cultural Day and
+  the PEF inter-school results (Newsletter Q3, Oct–Dec 2025). The PDF gives no dates
+  for the IPAC and Sindh items, so they are labelled "PEN news". Photos reuse
+  existing site images and are not of the specific events.
+- PEN heroes: full texts of "The Next Bapsi Sidhwa" and "Against All Odds", and the
+  new Darkhshan Jokhio story (photo is a general school image). Blog: the new
+  "Progressive Education Network: Revolutionizing Public Education" article and the
+  full "Why Donate" article.
+- Donations: at the user's choice, the bank account is the one the PDF lists from
+  the flood-relief appeal page (title "Progressive Education Network - Covid19",
+  Samba Bank, Garden Town Branch), replacing the Samba and Bank Alfalah accounts.
+  The PDF itself asks for confirmation with PEN Finance before publishing; that
+  confirmation is still pending.
+- Social links: Facebook, Instagram and X profiles from the PDF's contact section.
+  Contact details already matched.
+- Not added, because the site has no place for them yet: the partners and
+  collaborators list (PEIMA, PEF, Providentia, LUMS, Allah Wally Trust, IPAC), the
+  goal's sub-points, the quote "A Child Miseducated is a Child Lost.", the "Ways to
+  give" and "Where your donation goes" lists, and the bank branch name.
 
 ## Website navigation outline
 

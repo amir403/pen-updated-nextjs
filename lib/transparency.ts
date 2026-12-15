@@ -19,7 +19,7 @@ export const existingPartners:Partner[]=[
 ];
 export type ImpactFigure={value:string;label:string};
 export const publishedImpact:ImpactFigure[]=[
- {value:'530',label:'Adopted schools'},
- {value:'90,301',label:'Enrolled students'},
- {value:'27',label:'Districts across Pakistan'},
+ {"value": "480", "label": "Adopted schools"},
+ {"value": "45,408", "label": "Enrolled students"},
+ {"value": "26", "label": "Districts across Pakistan"},
 ];

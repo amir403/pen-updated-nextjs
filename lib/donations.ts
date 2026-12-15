@@ -8,7 +8,7 @@ export type DonationSettings={child_title:string;child_amount:number;max_childre
 /** Icons for sponsorship options; the key is stored with each option. */
 export const sponsorshipIcons=['class','school','lab','classroom','washroom','furniture','water','child'] as const;
 
-export const donationSettings:DonationSettings = {child_title:'Sponsor a child',child_amount:30000,max_children:1000,account_title:'Progressive Education Network'};
+export const donationSettings:DonationSettings = {child_title:'Sponsor a child',child_amount:30000,max_children:1000,account_title:"Progressive Education Network - Covid19"};
 
 /** Sponsorship options other than the per-child rate, which the calculator handles separately. */
 export const sponsorships:SponsorshipOption[] = [
@@ -21,8 +21,7 @@ export const sponsorships:SponsorshipOption[] = [
   {title:'Electric water cooler',amount:150000,period:'each',icon:'water'},
 ];
 export const donationBanks:BankAccount[] = [
-  {name:'Samba Bank Limited',number:'2000287237',iban:'PK67SAMB0000002000287237',swift:'SAMBPKKA'},
-  {name:'Bank Alfalah Limited',number:'5501-5000450414',iban:'PK19ALFH5501005000450414',swift:null},
+ {"name": "Samba Bank Limited", "number": "2000825207", "iban": "PK45SAMB0000002000825207", "swift": "SAMBPKKA"},
 ];
 
 /** All options as the donation page lists them: the per-child rate first, then the others. */
