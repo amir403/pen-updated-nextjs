@@ -50,6 +50,10 @@ The first visit follows the system theme; an explicit choice is saved as
 the theme before paint, while `app/theme.css` defines the dark palette for page
 content and portaled dialogs. Both themes share the same content and animations.
 
+## GoDaddy (cPanel) deployment
+
+Pushes to `main` build the site and upload it by FTP to a cPanel Node.js app, and upload the Laravel API to `api.<domain>`. Setup, secrets and first-run steps: `docs/DEPLOYMENT-GODADDY.md`.
+
 ## Vercel deployment
 
 Import this repository into Vercel and select the repository root (`./`).

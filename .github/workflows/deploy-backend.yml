@@ -1,0 +1,70 @@
+# Installs the Laravel API's dependencies and uploads it by FTP to api.<domain> on GoDaddy.
+# Setup and required secrets: docs/DEPLOYMENT-GODADDY.md
+name: Deploy API (backend)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/**"
+      - ".github/workflows/deploy-backend.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-backend
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          tools: composer:v2
+
+      - name: Install dependencies
+        run: composer install --no-dev --optimize-autoloader --no-interaction --prefer-dist
+
+      - name: Keep empty storage folders in the upload
+        # The FTP action skips .gitignore files, so give each storage folder a placeholder.
+        run: find storage bootstrap/cache -type d -exec touch {}/.keep \;
+
+      - name: Upload by FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./backend/
+          server-dir: ${{ secrets.BACKEND_FTP_DIR }}
+          state-name: .ftp-deploy-backend-state.json
+          # Never touch the server's .env, uploads, logs or the storage symlink.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .env*
+            tests/**
+            phpunit.xml
+            public/storage
+            public/storage/**
+
+      # Runs only once SSH is enabled and the repository variable DEPLOY_SSH is set to true.
+      - name: Run migrations over SSH
+        if: ${{ vars.DEPLOY_SSH == 'true' }}
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USERNAME }}
+          key: ${{ secrets.SSH_KEY }}
+          script: |
+            cd ${{ secrets.BACKEND_SSH_DIR }}
+            php artisan migrate --force
+            php artisan db:seed --force
+            php artisan optimize
