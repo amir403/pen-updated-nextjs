@@ -21,9 +21,9 @@ export const heroSlides:HeroSlide[]=[
 export const statIcons=['school','students','districts','teachers','books','heart'] as const;
 
 export const impactStats:ImpactStat[]=[
- {value:530,label:'Adopted schools',icon:'school'},
- {value:90301,label:'Enrolled students',icon:'students'},
- {value:27,label:'Districts across Pakistan',icon:'districts'},
+ {"value": 480, "label": "Adopted schools", "icon": "school"},
+ {"value": 45408, "label": "Enrolled students", "icon": "students"},
+ {"value": 26, "label": "Districts across Pakistan", "icon": "districts"},
 ];
 
 export const homepageText:HomepageText={
@@ -31,7 +31,7 @@ export const homepageText:HomepageText={
  hero_caption:'A smile. A school. A new beginning.',
  stats_kicker:'ONE MISSION.',
  stats_heading:'Thousands of possibilities.',
- stats_note:'Figures published on PEN’s homepage.',
+ stats_note:"Figures from PEN’s approved website content.",
  about_image:'/images/IMG_4631.jpg',
  about_since:'2005',
  about_heading:'Potential is everywhere.',

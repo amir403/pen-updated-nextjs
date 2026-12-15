@@ -28,10 +28,10 @@ class AdminApiTest extends TestCase
         $this->getJson('/api/content')
             ->assertOk()
             ->assertJsonCount(30, 'pages')
-            ->assertJsonCount(9, 'articles')
+            ->assertJsonCount(15, 'articles')
             ->assertJsonCount(268, 'schools')
             ->assertJsonCount(51, 'resources')
-            ->assertJsonCount(8, 'team')
+            ->assertJsonCount(9, 'team')
             ->assertJsonPath('settings.social_media.5.label', 'YouTube');
     }
 
@@ -84,7 +84,7 @@ class AdminApiTest extends TestCase
 
         $id = $this->postJson('/api/articles', $payload)
             ->assertCreated()
-            ->assertJsonPath('data.position', 10)
+            ->assertJsonPath('data.position', 16)
             ->json('data.id');
 
         $this->postJson('/api/articles', $payload)->assertJsonValidationErrors('slug');
@@ -97,7 +97,7 @@ class AdminApiTest extends TestCase
             ->assertJsonPath('data.body.1', 'Second paragraph.');
 
         $this->deleteJson("/api/articles/{$id}")->assertNoContent();
-        $this->assertSame(9, Article::count());
+        $this->assertSame(15, Article::count());
     }
 
     public function test_every_seeded_record_collection_item_and_setting_passes_validation(): void

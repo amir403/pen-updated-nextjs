@@ -65,7 +65,7 @@ export type SiteContent={
 /** Content bundled with the site; used when the Laravel API is not configured or unreachable. */
 export const staticSiteContent:SiteContent={
  pageMeta,
- articles:articles.map(a=>({...a,sourceUrl:'https://pen.org.pk/'+a.slug+'/'})),
+ articles,
  faqs:faqs as [string,string][],
  schools:data.schools,
  resources:data.resources,
