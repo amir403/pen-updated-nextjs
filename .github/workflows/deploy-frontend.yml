@@ -22,21 +22,37 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check FTP settings
+        id: ftp
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+        run: |
+          if [ -z "$FTP_SERVER" ]; then
+            echo "::notice::FTP secrets are not set, so the GoDaddy deploy is skipped. See docs/DEPLOYMENT-GODADDY.md."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.ftp.outputs.ready == 'true'
         with:
           node-version: 22
           cache: npm
 
       - name: Install dependencies
+        if: steps.ftp.outputs.ready == 'true'
         run: npm ci --no-audit --no-fund
 
       - name: Build
+        if: steps.ftp.outputs.ready == 'true'
         run: npm run build:vercel
         env:
           # Optional at build time: pages fall back to bundled content and refresh from the API at runtime.
           PEN_API_URL: ${{ secrets.PEN_API_URL }}
 
       - name: Assemble the standalone app
+        if: steps.ftp.outputs.ready == 'true'
         run: |
           cp -r public .next/standalone/public
           mkdir -p .next/standalone/.next
@@ -46,6 +62,7 @@ jobs:
           date -u +%FT%TZ > .next/standalone/tmp/restart.txt
 
       - name: Upload by FTP
+        if: steps.ftp.outputs.ready == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}

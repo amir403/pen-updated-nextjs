@@ -23,19 +23,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check FTP settings
+        id: ftp
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+        run: |
+          if [ -z "$FTP_SERVER" ]; then
+            echo "::notice::FTP secrets are not set, so the GoDaddy deploy is skipped. See docs/DEPLOYMENT-GODADDY.md."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: shivammathur/setup-php@v2
+        if: steps.ftp.outputs.ready == 'true'
         with:
           php-version: "8.3"
           tools: composer:v2
 
       - name: Install dependencies
+        if: steps.ftp.outputs.ready == 'true'
         run: composer install --no-dev --optimize-autoloader --no-interaction --prefer-dist
 
       - name: Keep empty storage folders in the upload
+        if: steps.ftp.outputs.ready == 'true'
         # The FTP action skips .gitignore files, so give each storage folder a placeholder.
         run: find storage bootstrap/cache -type d -exec touch {}/.keep \;
 
       - name: Upload by FTP
+        if: steps.ftp.outputs.ready == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -57,7 +73,7 @@ jobs:
 
       # Runs only once SSH is enabled and the repository variable DEPLOY_SSH is set to true.
       - name: Run migrations over SSH
-        if: ${{ vars.DEPLOY_SSH == 'true' }}
+        if: ${{ steps.ftp.outputs.ready == 'true' && vars.DEPLOY_SSH == 'true' }}
         uses: appleboy/ssh-action@v1
         with:
           host: ${{ secrets.SSH_HOST }}
