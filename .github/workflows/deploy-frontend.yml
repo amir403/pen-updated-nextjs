@@ -63,20 +63,42 @@ jobs:
           mkdir -p .next/standalone/tmp
           date -u +%FT%TZ > .next/standalone/tmp/restart.txt
 
+      # lftp uploads in parallel, reconnects when the server drops the connection, and on a
+      # re-run skips what is already on the server, so a large first upload can finish.
+      - name: Install lftp
+        if: steps.ftp.outputs.ready == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
       - name: Upload by FTP
         if: steps.ftp.outputs.ready == 'true'
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          local-dir: ./.next/standalone/
-          server-dir: ${{ secrets.FRONTEND_FTP_DIR }}
-          state-name: .ftp-deploy-frontend-state.json
-          # Keep the server's own .env and Passenger files out of the sync.
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .env*
-            .htaccess
+        working-directory: .next/standalone
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ secrets.FRONTEND_FTP_DIR }}
+        run: |
+          lftp_connect() {
+            # Explicit FTPS on port 21. The password comes from LFTP_PASSWORD, so it never appears in the log.
+            echo "set cmd:fail-exit true"
+            echo "set ftp:ssl-force true"
+            echo "set ftp:ssl-protect-data true"
+            echo "set net:max-retries 10"
+            echo "set net:reconnect-interval-base 5"
+            echo "set net:timeout 60"
+            echo "open --env-password -u \"$FTP_USERNAME\" \"$FTP_SERVER\""
+            echo "cd \"$FTP_DIR\""
+          }
+          {
+            lftp_connect
+            # Dependencies and images: compared by size; removed dependencies are deleted.
+            echo "mkdir -p -f node_modules"
+            echo "mirror -R --parallel=8 --ignore-time --delete node_modules node_modules"
+            echo "mkdir -p -f public"
+            echo "mirror -R --parallel=8 --ignore-time public public"
+            # Build output: replaced, except the runtime cache Next.js keeps on the server.
+            echo "mkdir -p -f .next"
+            echo "mirror -R --parallel=8 --delete -x ^cache/ .next .next"
+            # server.js, package.json and tmp/restart.txt last, so the restart follows the new files.
+            echo 'mirror -R --parallel=8 -x ^node_modules/ -x ^public/ -x ^\.next/ -x ^\.env . .'
+          } | lftp
