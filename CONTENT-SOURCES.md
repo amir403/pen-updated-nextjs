@@ -64,6 +64,11 @@ conflict listed below.
   goal's sub-points, the quote "A Child Miseducated is a Child Lost.", the "Ways to
   give" and "Where your donation goes" lists, and the bank branch name.
 
+Source notes, 16 December 2026: at the user's request, the visible source and
+provenance notes were removed from the public pages (homepage counter note, `/impact`,
+school directory, resources, About accountability, article pages and donation rates).
+The provenance recorded in this file is unchanged.
+
 ## Website navigation outline
 
 The user supplied `WEBSITE OUTLINE.docx` on 19 October 2026. Its eight thematic
