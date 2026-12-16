@@ -75,7 +75,8 @@ GitHub par repo kholein → **Settings** (upar wali tab) → left menu **Secrets
 
 - Folder wale secrets ke aakhir mein `/` zaroori hai.
 - Secret save hone ke baad dobara nazar nahi aata, sirf badla ja sakta hai. Ye theek hai.
-- **Variables** tab abhi khali rehne dein; wo sirf SSH ke liye hai (neeche dekhein).
+- **Certificate ka naam:** agar deploy "certificate common name doesn't match" ka error de, to server FTP par apne hosting provider ka certificate dikhata hai. Browser mein `https://SERVER-IP:2083` khol kar certificate ka **Common Name** dekhein (jaise `*.hostingcare.net`). Phir **Variables** tab → **New repository variable**: Name `FTP_CERT_DOMAIN`, Value `hostingcare.net` (bina `*.`). Workflow `FTP_SERVER` ke IP se usi naam ke saath connect karega aur certificate poora check karega.
+- **Variables** tab mein iske ilawa sirf SSH wali setting aati hai (neeche dekhein).
 
 ## Step 7: API upload
 
