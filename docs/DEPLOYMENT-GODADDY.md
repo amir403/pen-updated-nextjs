@@ -12,7 +12,9 @@ Website do hisson mein chalti hai:
 - `.github/workflows/deploy-frontend.yml`: website build karta hai, upload karta hai aur app restart karta hai (`tmp/restart.txt`).
 - `.github/workflows/deploy-backend.yml`: `composer install --no-dev` ke baad Laravel upload karta hai. Server ki `.env`, uploads, logs aur volunteer documents ko nahi chhedta.
 
-Jab tak FTP secrets na hon, dono workflows deploy skip kar dete hain. Dono **Actions → workflow → Run workflow** se haath se bhi chalaye ja sakte hain. Sirf badli hui files upload hoti hain; server par `.ftp-deploy-*-state.json` files delete na karein. Pehli upload mein kaafi waqt lagta hai.
+Har deploy tabhi chalta hai jab `FTP_SERVER` aur us ka apna folder secret (`BACKEND_FTP_DIR` ya `FRONTEND_FTP_DIR`) mojood ho; warna skip ho jata hai. Dono workflows **Actions → workflow → Run workflow** se haath se bhi chalaye ja sakte hain.
+
+Upload `lftp` se hota hai: ek saath 8 files jati hain, connection kat jaye to khud dobara jurta hai, aur server par jo files pehle se mojood hon wo dobara nahi bhejta. Pehli upload lambi hoti hai; beech mein fail ho jaye to workflow dobara chala dein, wo wahin se aage barhega.
 
 Neeche `domain.com` ki jagah apna domain aur `USERNAME` ki jagah apna cPanel username likhein (cPanel ke right side par "Current User" mein likha hota hai).
 
