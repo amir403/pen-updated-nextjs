@@ -45,7 +45,7 @@ export function Donation() {
           <TabsList aria-label="Choose your sponsorship"><TabsTrigger value="children">Sponsor children</TabsTrigger><TabsTrigger value="other">Other sponsorships</TabsTrigger></TabsList>
           <TabsContent value="children">
             <div className="sponsorship-calculator">
-              <div className="calculator-rate"><GraduationCap size={26} aria-hidden="true"/><div><span>Published child sponsorship</span><strong>PKR {money(sponsorshipOptions[0].amount)} <small>per child / year</small></strong></div></div>
+              <div className="calculator-rate"><GraduationCap size={26} aria-hidden="true"/><div><span>Child sponsorship</span><strong>PKR {money(sponsorshipOptions[0].amount)} <small>per child / year</small></strong></div></div>
               <fieldset className="calculator-period"><legend>View your estimate</legend><div>
                 <label><input type="radio" name="sponsorship-period" value="yearly" checked={period==='yearly'} onChange={()=>setPeriod('yearly')}/><span>Yearly total</span></label>
                 <label><input type="radio" name="sponsorship-period" value="monthly" checked={period==='monthly'} onChange={()=>setPeriod('monthly')}/><span>Monthly equivalent</span></label>
@@ -59,8 +59,8 @@ export function Donation() {
                 <div className="quantity-presets" aria-label="Suggested numbers of children">{[1,2,5,10].map(value=><button type="button" key={value} aria-pressed={validCount&&count===value} onClick={()=>setQuantity(String(value))}>{value} {value===1?'child':'children'}</button>)}</div>
               </div>
               <output htmlFor="sponsored-children" className="calculator-inline-total" aria-live="off"><span>Your estimate<small>{period==='monthly'?'Monthly equivalent':'Yearly total'}</small></span><strong>PKR {total===null?'—':money(total)}</strong></output>
-              <p className="calculator-explanation">The monthly equivalent is the published annual rate divided by 12: PKR {money(sponsorshipOptions[0].amount/12)} per child. Confirm payment arrangements directly with PEN.</p>
-              <a href={officialDonationUrl} target="_blank" rel="noreferrer" className="text-link">See PEN’s published rates<ArrowUpRight size={15} aria-hidden="true"/></a>
+              <p className="calculator-explanation">The monthly equivalent is the annual rate divided by 12: PKR {money(sponsorshipOptions[0].amount/12)} per child. Confirm payment arrangements directly with PEN.</p>
+              <a href={officialDonationUrl} target="_blank" rel="noreferrer" className="text-link">See all sponsorship rates<ArrowUpRight size={15} aria-hidden="true"/></a>
             </div>
           </TabsContent>
           <TabsContent value="other"><div className="donation-options">{sponsorshipOptions.slice(1).map((item,index)=>{
@@ -68,7 +68,7 @@ export function Donation() {
             return <button type="button" key={item.id} onClick={()=>setSelectedOther(index+1)} className={`donation-option ${selectedOther===index+1?'chosen':''}`} aria-pressed={selectedOther===index+1}>
               <Icon size={24} aria-hidden="true"/><span><strong>{item.title}</strong><span><b>PKR {money(item.amount)}</b> / {item.period}</span></span><span className="radio-mark">{selectedOther===index+1&&<Check size={12} aria-hidden="true"/>}</span>
             </button>;
-          })}</div><p className="source-note">Sponsorship amounts published by PEN. Confirm current details before transferring.</p></TabsContent>
+          })}</div></TabsContent>
         </Tabs>
       </div>
       <aside className="donation-summary" id="sponsorship-estimate" tabIndex={-1} aria-label="Your sponsorship estimate"><img src={images.hero} alt="Children at a PEN-supported school"/><div>
@@ -81,7 +81,7 @@ export function Donation() {
       </div></aside>
     </div>
     <DonationWays onChoose={index=>{if(index===0)setMode('children');else{setMode('other');setSelectedOther(index);}requestAnimationFrame(()=>{const estimate=document.getElementById('sponsorship-estimate');estimate?.focus({preventScroll:true});estimate?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});}}/>
-    <div className="bank-section" id="bank-details"><div className="section-heading"><div><p className="eyebrow"><span/>OTHER WAYS TO GIVE</p><h2>A direct contribution. A real difference.</h2><p className="section-intro">Use PEN’s published bank details or send a cheque in favour of Progressive Education Network.</p></div></div>
+    <div className="bank-section" id="bank-details"><div className="section-heading"><div><p className="eyebrow"><span/>OTHER WAYS TO GIVE</p><h2>A direct contribution. A real difference.</h2><p className="section-intro">Use the bank details below or send a cheque in favour of Progressive Education Network.</p></div></div>
       <div className="bank-grid">{donationBanks.map(bank=><div className="bank-card" key={bank.name}><h3>{bank.name}</h3><dl><dt>Account title</dt><dd>{donations.account_title}</dd><dt>Account number</dt><dd>{bank.number}</dd><dt>IBAN</dt><dd className="iban">{bank.iban}</dd>{bank.swift&&<><dt>SWIFT code</dt><dd>{bank.swift}</dd></>}</dl><Button variant="outline" onClick={()=>copy(bank.iban)}>{copied===bank.iban?<Check size={15} aria-hidden="true"/>:<Copy size={15} aria-hidden="true"/>} {copied===bank.iban?'Copied':'Copy IBAN'}</Button></div>)}</div>
       <div className="cheque-note"><Mail size={23} aria-hidden="true"/><p><strong>Prefer to send a cheque?</strong><br/>Address it to Progressive Education Network, 172-A, Ahmad Block, New Garden Town, Lahore 54000.</p><Link className="text-link" href="/contact-us">Need help?<ArrowUpRight size={16} aria-hidden="true"/></Link></div>
     </div>

@@ -31,7 +31,7 @@ export const homepageText:HomepageText={
  hero_caption:'A smile. A school. A new beginning.',
  stats_kicker:'ONE MISSION.',
  stats_heading:'Thousands of possibilities.',
- stats_note:"Figures from PEN’s approved website content.",
+ stats_note:"",
  about_image:'/images/IMG_4631.jpg',
  about_since:'2005',
  about_heading:'Potential is everywhere.',
