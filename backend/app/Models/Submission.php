@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Attributes\Hidden;
 use Illuminate\Database\Eloquent\Model;
 
 /**
- * A contact or volunteer form entry sent from the website.
+ * A contact, volunteer or donation form entry sent from the website.
  */
 #[Fillable(['type', 'status', 'name', 'email', 'phone', 'subject', 'message', 'data', 'files'])]
 #[Hidden(['files'])]
