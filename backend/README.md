@@ -46,8 +46,9 @@ All responses are JSON. Admin endpoints require `Authorization: Bearer <token>`.
 | Method | Path | Purpose |
 | --- | --- | --- |
 | GET | `/api/content` | Public: everything the website renders, in one response |
+| POST | `/api/forms/donation` | Public donation pledge (amount, General/Zakat/Sadqah, donor details, bank transfer or cheque/cash pickup); returns a `PEN-00001`-style reference. No payment is taken |
 | POST | `/api/forms/contact`, `/api/forms/volunteer` | Public website forms (volunteer: multipart with up to five 5 MB PDF/JPG/PNG `documents[]`). Rejects a filled `website` honeypot; 5 per visitor per 10 minutes |
-| GET, PUT, DELETE | `/api/submissions`, `/api/submissions/{id}` | Admin inbox (`?type=contact\|volunteer`, `?status=new\|read\|archived`); opening marks read, delete removes documents |
+| GET, PUT, DELETE | `/api/submissions`, `/api/submissions/{id}` | Admin inbox (`?type=contact\|volunteer\|donation`, `?status=new\|read\|archived`); opening marks read, delete removes documents |
 | GET | `/api/submissions/{id}/files/{index}` | Download a volunteer document (admins only) |
 | POST | `/api/auth/login` | Email + password → token (rate-limited to 5 attempts per minute; tokens expire after 12 hours) |
 | GET | `/api/auth/me` | Signed-in user |

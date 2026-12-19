@@ -9,7 +9,8 @@ export const metadata={title:'Form submission'};
 
 type Entry={id:number;type:string;status:string;name:string;email:string;phone:string|null;subject:string|null;message:string|null;data:Record<string,string|null>;documents:{name:string;size:number}[];created_at:string};
 
-const labels:Record<string,string>={topic:'Topic',father_name:'Father name',cnic:'CNIC',institution:'Institution',degree:'Degree',address:'Address'};
+const labels:Record<string,string>={topic:'Topic',father_name:'Father name',cnic:'CNIC',institution:'Institution',degree:'Degree',address:'Address',purpose:'Supporting',amount:'Amount',frequency:'Frequency',fund:'Type of giving',payment_method:'Payment method',country:'Country',province:'Province',city:'City',postal_code:'Postal code'};
+const typeTitles:Record<string,string>={donation:'Donation',volunteer:'Volunteer application',contact:'Contact message'};
 
 export default async function Submission({params}:{params:Promise<{id:string}>}){
  const {id}=await params;
@@ -17,9 +18,9 @@ export default async function Submission({params}:{params:Promise<{id:string}>})
  if(response.status===404)notFound();
  if(!response.ok)throw new Error(`Admin API failed with HTTP ${response.status}`);
  const entry=(await response.json() as {data:Entry}).data;
- const rows:[string,string|null][]=[['Received',formatDateTime(entry.created_at)],['Email',entry.email],['Phone',entry.phone],...Object.entries(entry.data).map(([key,value]):[string,string|null]=>[labels[key]??key,value])];
+ const rows:[string,string|null][]=[['Received',formatDateTime(entry.created_at)],['Email',entry.email],['Phone',entry.phone],...Object.entries(entry.data??{}).map(([key,value]):[string,string|null]=>[labels[key]??key,value])];
  return <>
-  <header className="admin-header"><div><Link href="/admin/submissions" className="admin-back">← Form submissions</Link><h1>{entry.name}</h1><p>{entry.type==='volunteer'?'Volunteer application':'Contact message'}{entry.subject?' · '+entry.subject:''}</p></div>
+  <header className="admin-header"><div><Link href="/admin/submissions" className="admin-back">← Form submissions</Link><h1>{entry.name}</h1><p>{typeTitles[entry.type]??entry.type}{entry.subject?' · '+entry.subject:''}</p></div>
    <SubmissionActions id={String(entry.id)} status={entry.status}/>
   </header>
   <div className="admin-card admin-entry">

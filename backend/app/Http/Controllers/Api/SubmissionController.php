@@ -11,14 +11,14 @@ use Illuminate\Validation\Rule;
 use Symfony\Component\HttpFoundation\StreamedResponse;
 
 /**
- * The admin inbox of contact and volunteer form entries.
+ * The admin inbox of contact, volunteer and donation form entries.
  */
 class SubmissionController extends Controller
 {
     public function index(Request $request): JsonResponse
     {
         $filters = $request->validate([
-            'type' => ['nullable', 'in:contact,volunteer'],
+            'type' => ['nullable', 'in:contact,volunteer,donation'],
             'status' => ['nullable', Rule::in(Submission::STATUSES)],
         ]);
 

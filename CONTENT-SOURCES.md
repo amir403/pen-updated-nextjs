@@ -69,6 +69,18 @@ provenance notes were removed from the public pages (homepage counter note, `/im
 school directory, resources, About accountability, article pages and donation rates).
 The provenance recorded in this file is unchanged.
 
+Donation form, 19 December 2026: at the user's request, `/donate-now` opens with a
+three-step donation form whose layout follows the client's reference,
+https://www.tcf.org.pk/donate/ (amount, donor details, payment method). Only the
+layout is adapted; no TCF text, figures or branding are used. Funds (General, Zakat,
+Sadqah), currencies (PKR, USD, AED) and the preset amounts are editorial choices
+pending client confirmation; the PKR 30,000 preset matches PEN's published annual
+child sponsorship. No online payment is taken: the form records a pledge in the
+admin inbox and shows PEN's bank details. Card payment needs a payment gateway
+account that PEN has not provided. The sponsorship calculator now fills in this
+form instead of linking to the official donation page, whose GiveWP form returned
+an HTTP 500 error in test mode when checked on 17 December 2026.
+
 ## Website navigation outline
 
 The user supplied `WEBSITE OUTLINE.docx` on 19 October 2026. Its eight thematic

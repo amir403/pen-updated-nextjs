@@ -39,6 +39,43 @@ class FormSubmissionsTest extends TestCase
         ];
     }
 
+    private function donation(array $overrides = []): array
+    {
+        return [
+            'purpose' => 'Sponsor a child',
+            'frequency' => 'monthly',
+            'currency' => 'PKR',
+            'amount' => 2500,
+            'fund' => 'zakat',
+            'first_name' => 'Sara',
+            'last_name' => 'Malik',
+            'email' => 'sara@example.org',
+            'phone' => '+92 321 7654321',
+            'country' => 'Pakistan',
+            'city' => 'Lahore',
+            'payment_method' => 'bank_transfer',
+            ...$overrides,
+        ];
+    }
+
+    public function test_donation_pledges_are_saved_with_a_reference(): void
+    {
+        $response = $this->postJson('/api/forms/donation', $this->donation())->assertCreated();
+
+        $submission = Submission::sole();
+        $response->assertJsonPath('reference', 'PEN-'.str_pad((string) $submission->id, 5, '0', STR_PAD_LEFT));
+        $this->assertSame(['donation', 'Sara Malik', 'PKR 2,500 (Monthly) · Zakat'], [$submission->type, $submission->name, $submission->subject]);
+        $this->assertSame(['Sponsor a child', 'Bank transfer / deposit', 'Lahore'], [$submission->data['purpose'], $submission->data['payment_method'], $submission->data['city']]);
+    }
+
+    public function test_invalid_donation_pledges_are_rejected(): void
+    {
+        $this->postJson('/api/forms/donation', $this->donation(['website' => 'x']))->assertJsonValidationErrors('website');
+        $this->postJson('/api/forms/donation', $this->donation(['fund' => 'other', 'currency' => 'EUR', 'amount' => 0, 'payment_method' => 'card', 'phone' => 'abc']))
+            ->assertJsonValidationErrors(['fund', 'currency', 'amount', 'payment_method', 'phone']);
+        $this->assertSame(0, Submission::count());
+    }
+
     public function test_contact_form_entries_are_saved(): void
     {
         $this->postJson('/api/forms/contact', $this->contact())->assertCreated();

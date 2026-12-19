@@ -24,6 +24,7 @@ Route::post('/auth/login', [AuthController::class, 'login'])->middleware('thrott
 Route::middleware('throttle:forms')->group(function () {
     Route::post('/forms/contact', [FormSubmissionController::class, 'contact']);
     Route::post('/forms/volunteer', [FormSubmissionController::class, 'volunteer']);
+    Route::post('/forms/donation', [FormSubmissionController::class, 'donation']);
 });
 
 Route::middleware('auth:sanctum')->group(function () {

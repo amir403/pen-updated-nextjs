@@ -4,6 +4,7 @@ import {useState} from 'react';
 import Link from 'next/link';
 import {Armchair, ArrowUpRight, BookOpen, Building2, Check, Copy, DoorOpen, Droplets, GraduationCap, Mail, Minus, Plus, School, ShieldCheck, Users} from 'lucide-react';
 import {DonationWays} from '@/components/donation-ways';
+import {DonationForm, type DonationPreset} from '@/components/donation-form';
 import {Button} from '@/components/ui/button';
 import {Input} from '@/components/ui/input';
 import {Tabs, TabsContent, TabsList, TabsTrigger} from '@/components/ui/tabs';
@@ -15,7 +16,7 @@ import {useSiteContent} from '@/components/site-content-provider';
 const optionIcons = {child:GraduationCap,class:Users,school:School,lab:BookOpen,classroom:Building2,washroom:DoorOpen,furniture:Armchair,water:Droplets} as const;
 
 export function Donation() {
-  const {site:{donation_url:officialDonationUrl},donations,sponsorships,bankAccounts:donationBanks} = useSiteContent();
+  const {donations,sponsorships,bankAccounts:donationBanks} = useSiteContent();
   const sponsorshipOptions = sponsorshipList(donations,sponsorships);
   const maximumChildren = donations.max_children;
   const [mode,setMode] = useState('children');
@@ -23,6 +24,12 @@ export function Donation() {
   const [quantity,setQuantity] = useState('1');
   const [period,setPeriod] = useState('yearly');
   const [copied,setCopied] = useState('');
+  const [preset,setPreset] = useState<DonationPreset|null>(null);
+  // Hands the calculator's choice to the donation form above and moves the visitor there.
+  function donateWith(next:DonationPreset) {
+    setPreset(next);
+    requestAnimationFrame(()=>document.getElementById('donate-form')?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}));
+  }
   const count = Number(quantity);
   const validCount = /^\d+$/.test(quantity) && Number.isSafeInteger(count) && count>=1 && count<=maximumChildren;
   const childMode = mode==='children';
@@ -38,7 +45,13 @@ export function Donation() {
   }
 
   return <section className="section container donation-page">
-    <nav className="giving-jump-links" aria-label="Donation sections"><a href="#sponsorship-calculator">Child sponsorship</a><a href="#donation-shop">Donation shop</a><a href="#giving-options">More ways to give</a><a href="#custom-giving">Custom donation</a><a href="#zakat-calculator">Zakat calculator</a><a href="#bank-details">Bank details</a></nav>
+    <div className="donate-form-section" id="donate-form">
+      <div className="donate-form-intro"><p className="eyebrow"><span/>DONATE ONLINE</p><h2>Change begins<br/>with education.</h2><p className="section-intro">Choose an amount, tell us a little about yourself and pick how you would like to pay. The PEN team receives your details and confirms your gift.</p>
+        <ul className="donate-form-points"><li><Check size={16} aria-hidden="true"/>General, Zakat or Sadqah giving</li><li><Check size={16} aria-hidden="true"/>One-time or monthly support</li><li><Check size={16} aria-hidden="true"/>Bank transfer, cheque or cash pickup</li></ul>
+        <img src={images.hero} alt="Children at a PEN-supported school" loading="lazy"/></div>
+      <DonationForm key={preset?`${preset.purpose}-${preset.amount}-${preset.frequency}`:'default'} preset={preset}/>
+    </div>
+    <nav className="giving-jump-links" aria-label="Donation sections"><a href="#donate-form">Donate online</a><a href="#sponsorship-calculator">Child sponsorship</a><a href="#donation-shop">Donation shop</a><a href="#giving-options">More ways to give</a><a href="#custom-giving">Custom donation</a><a href="#zakat-calculator">Zakat calculator</a><a href="#bank-details">Bank details</a></nav>
     <div className="donation-layout" id="sponsorship-calculator">
       <div><p className="eyebrow"><span/>INVEST IN POSSIBILITY</p><h2>A little support.<br/>A world of possibility.</h2><p className="section-intro">Plan support for one child or many, or explore another way to strengthen a learning community.</p>
         <Tabs value={mode} onValueChange={setMode} className="sponsorship-tabs">
@@ -60,7 +73,7 @@ export function Donation() {
               </div>
               <output htmlFor="sponsored-children" className="calculator-inline-total" aria-live="off"><span>Your estimate<small>{period==='monthly'?'Monthly equivalent':'Yearly total'}</small></span><strong>PKR {total===null?'—':money(total)}</strong></output>
               <p className="calculator-explanation">The monthly equivalent is the annual rate divided by 12: PKR {money(sponsorshipOptions[0].amount/12)} per child. Confirm payment arrangements directly with PEN.</p>
-              <a href={officialDonationUrl} target="_blank" rel="noreferrer" className="text-link">See all sponsorship rates<ArrowUpRight size={15} aria-hidden="true"/></a>
+              <a href="#donation-shop" className="text-link">See all sponsorship rates<ArrowUpRight size={15} aria-hidden="true"/></a>
             </div>
           </TabsContent>
           <TabsContent value="other"><div className="donation-options">{sponsorshipOptions.slice(1).map((item,index)=>{
@@ -76,8 +89,8 @@ export function Donation() {
         <p className="donation-amount" aria-live="polite" aria-atomic="true"><span>PKR</span> {total===null?'—':money(total)}</p>
         <p className="donation-period">{childMode?(period==='monthly'?'Monthly equivalent':'Yearly total'):option.period}</p>
         {childMode&&validCount&&<dl className="donation-breakdown"><div><dt>Children to support</dt><dd>{money(count)}</dd></div><div><dt>Annual rate per child</dt><dd>PKR {money(sponsorshipOptions[0].amount)}</dd></div>{period==='monthly'&&<div><dt>Full-year equivalent</dt><dd>PKR {money(yearlyTotal)}</dd></div>}</dl>}
-        {valid?<Button asChild className="pen-button"><a href={officialDonationUrl} target="_blank" rel="noreferrer">Continue to PEN donation page<ArrowUpRight size={17} aria-hidden="true"/></a></Button>:<Button className="pen-button" disabled>Enter a valid number of children</Button>}
-        <p className="secure-note"><ShieldCheck size={15} aria-hidden="true"/>Payment is completed through PEN’s official channels. Confirm your chosen amount and payment arrangements with PEN; this estimate is not sent to their website.</p>
+        {valid&&total!==null?<Button type="button" className="pen-button" onClick={()=>donateWith({purpose:childMode?donations.child_title:option.title,amount:Math.round(total),frequency:childMode&&period==='monthly'?'monthly':'once'})}>Donate this amount<ArrowUpRight size={17} aria-hidden="true"/></Button>:<Button className="pen-button" disabled>Enter a valid number of children</Button>}
+        <p className="secure-note"><ShieldCheck size={15} aria-hidden="true"/>“Donate this amount” fills in the donation form at the top of this page.</p>
       </div></aside>
     </div>
     <DonationWays onChoose={index=>{if(index===0)setMode('children');else{setMode('other');setSelectedOther(index);}requestAnimationFrame(()=>{const estimate=document.getElementById('sponsorship-estimate');estimate?.focus({preventScroll:true});estimate?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});}}/>
